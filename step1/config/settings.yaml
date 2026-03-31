@@ -1,0 +1,45 @@
+timezone: Asia/Shanghai
+raw_retention_days: 7
+permanent_report_retention: true
+server:
+  host: 0.0.0.0
+  port: 8000
+logging:
+  level: INFO
+scheduler:
+  enabled: false
+  daily_lock_window: "00:30"
+runtime:
+  dry_run_only: false
+  cluster_no_bucket: true
+  use_reranker: false
+  embed_batch_size: 384
+  rerank_batch_size: 512
+  sentiment_coefficient: 1.0
+  upload_raw_html: false
+  generate_article_dossiers: false
+report:
+  title_format: "News Hub Daily Report - {date}"
+  latest_route: "/report/latest"
+  daily_route: "/report/{date}"
+cos:
+  raw_temp_bucket: news-raw-temp-1409516856
+  permanent_bucket: news-report-perm-1409516856
+mail:
+  sender_name: News Hub
+  subject_format: "[News Hub] Daily Report {date}"
+  include_cc: false
+  default_recipients: []
+sources:
+  tushare_enabled: true
+pipeline:
+  sentiment_enabled: true
+  translation_enabled: true
+  clustering_enabled: true
+  importance_enabled: true
+  summary_enabled: true
+thresholds:
+  importance_min: 60
+  cluster_similarity_min: 0.58
+  cluster_rerank_similarity_upper: 0.88
+  cluster_rerank_min: 0.28

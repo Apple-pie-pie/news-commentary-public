@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "date",
+    "headline",
+    "summary",
+    "body_markdown",
+    "key_consensus",
+    "key_disagreements"
+  ],
+  "properties": {
+    "date": { "type": "string" },
+    "headline": { "type": "string" },
+    "summary": { "type": "string" },
+    "body_markdown": { "type": "string" },
+    "key_consensus": { "type": "array", "items": { "type": "string" } },
+    "key_disagreements": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": true
+}

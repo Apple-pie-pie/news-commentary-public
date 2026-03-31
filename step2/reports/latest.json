@@ -1,0 +1,2640 @@
+{
+  "run_id": "13918ac172d4",
+  "generated_at": "2026-03-11T07:10:46.323026",
+  "metadata": {
+    "pipeline": {
+      "translate_enabled": true,
+      "cluster_enabled": true,
+      "importance_enabled": true,
+      "summary_enabled": true,
+      "sentiment_enabled": true
+    },
+    "window": {
+      "start": "2026-03-10T15:10:00.165344",
+      "end": "2026-03-11T15:10:00.165344"
+    }
+  },
+  "agent_feed_schema": "v2_top100_inline_full_text",
+  "statistics": {
+    "total_articles": 100,
+    "total_articles_all": 5406,
+    "clusters_count": 100,
+    "representative_count": 100,
+    "sources": [
+      "tushare"
+    ],
+    "categories": [
+      "ALL"
+    ]
+  },
+  "max_items": 100,
+  "selected_count": 100,
+  "clusters": [
+    {
+      "cluster_id": "ALL-7",
+      "member_count": 2044,
+      "representative_article_id": 4496,
+      "articles": [
+        4496
+      ]
+    },
+    {
+      "cluster_id": "ALL-25",
+      "member_count": 48,
+      "representative_article_id": 4463,
+      "articles": [
+        4463
+      ]
+    },
+    {
+      "cluster_id": "ALL-104",
+      "member_count": 42,
+      "representative_article_id": 3457,
+      "articles": [
+        3457
+      ]
+    },
+    {
+      "cluster_id": "ALL-16",
+      "member_count": 42,
+      "representative_article_id": 2387,
+      "articles": [
+        2387
+      ]
+    },
+    {
+      "cluster_id": "ALL-139",
+      "member_count": 24,
+      "representative_article_id": 2598,
+      "articles": [
+        2598
+      ]
+    },
+    {
+      "cluster_id": "ALL-142",
+      "member_count": 17,
+      "representative_article_id": 1,
+      "articles": [
+        1
+      ]
+    },
+    {
+      "cluster_id": "ALL-30",
+      "member_count": 17,
+      "representative_article_id": 2594,
+      "articles": [
+        2594
+      ]
+    },
+    {
+      "cluster_id": "ALL-78",
+      "member_count": 17,
+      "representative_article_id": 5252,
+      "articles": [
+        5252
+      ]
+    },
+    {
+      "cluster_id": "ALL-73",
+      "member_count": 16,
+      "representative_article_id": 2439,
+      "articles": [
+        2439
+      ]
+    },
+    {
+      "cluster_id": "ALL-29",
+      "member_count": 16,
+      "representative_article_id": 2682,
+      "articles": [
+        2682
+      ]
+    },
+    {
+      "cluster_id": "ALL-80",
+      "member_count": 15,
+      "representative_article_id": 320,
+      "articles": [
+        320
+      ]
+    },
+    {
+      "cluster_id": "ALL-44",
+      "member_count": 15,
+      "representative_article_id": 1517,
+      "articles": [
+        1517
+      ]
+    },
+    {
+      "cluster_id": "ALL-110",
+      "member_count": 15,
+      "representative_article_id": 3557,
+      "articles": [
+        3557
+      ]
+    },
+    {
+      "cluster_id": "ALL-222",
+      "member_count": 14,
+      "representative_article_id": 31,
+      "articles": [
+        31
+      ]
+    },
+    {
+      "cluster_id": "ALL-205",
+      "member_count": 14,
+      "representative_article_id": 4751,
+      "articles": [
+        4751
+      ]
+    },
+    {
+      "cluster_id": "ALL-517",
+      "member_count": 14,
+      "representative_article_id": 1548,
+      "articles": [
+        1548
+      ]
+    },
+    {
+      "cluster_id": "ALL-154",
+      "member_count": 14,
+      "representative_article_id": 4764,
+      "articles": [
+        4764
+      ]
+    },
+    {
+      "cluster_id": "ALL-45",
+      "member_count": 12,
+      "representative_article_id": 2795,
+      "articles": [
+        2795
+      ]
+    },
+    {
+      "cluster_id": "ALL-441",
+      "member_count": 12,
+      "representative_article_id": 2510,
+      "articles": [
+        2510
+      ]
+    },
+    {
+      "cluster_id": "ALL-553",
+      "member_count": 12,
+      "representative_article_id": 672,
+      "articles": [
+        672
+      ]
+    },
+    {
+      "cluster_id": "ALL-55",
+      "member_count": 12,
+      "representative_article_id": 705,
+      "articles": [
+        705
+      ]
+    },
+    {
+      "cluster_id": "ALL-577",
+      "member_count": 12,
+      "representative_article_id": 4404,
+      "articles": [
+        4404
+      ]
+    },
+    {
+      "cluster_id": "ALL-102",
+      "member_count": 11,
+      "representative_article_id": 1701,
+      "articles": [
+        1701
+      ]
+    },
+    {
+      "cluster_id": "ALL-81",
+      "member_count": 11,
+      "representative_article_id": 3069,
+      "articles": [
+        3069
+      ]
+    },
+    {
+      "cluster_id": "ALL-299",
+      "member_count": 10,
+      "representative_article_id": 4658,
+      "articles": [
+        4658
+      ]
+    },
+    {
+      "cluster_id": "ALL-12",
+      "member_count": 10,
+      "representative_article_id": 1668,
+      "articles": [
+        1668
+      ]
+    },
+    {
+      "cluster_id": "ALL-107",
+      "member_count": 10,
+      "representative_article_id": 238,
+      "articles": [
+        238
+      ]
+    },
+    {
+      "cluster_id": "ALL-24",
+      "member_count": 10,
+      "representative_article_id": 4554,
+      "articles": [
+        4554
+      ]
+    },
+    {
+      "cluster_id": "ALL-100",
+      "member_count": 10,
+      "representative_article_id": 5262,
+      "articles": [
+        5262
+      ]
+    },
+    {
+      "cluster_id": "ALL-324",
+      "member_count": 10,
+      "representative_article_id": 2782,
+      "articles": [
+        2782
+      ]
+    },
+    {
+      "cluster_id": "ALL-249",
+      "member_count": 10,
+      "representative_article_id": 2470,
+      "articles": [
+        2470
+      ]
+    },
+    {
+      "cluster_id": "ALL-614",
+      "member_count": 10,
+      "representative_article_id": 782,
+      "articles": [
+        782
+      ]
+    },
+    {
+      "cluster_id": "ALL-112",
+      "member_count": 10,
+      "representative_article_id": 1466,
+      "articles": [
+        1466
+      ]
+    },
+    {
+      "cluster_id": "ALL-420",
+      "member_count": 9,
+      "representative_article_id": 671,
+      "articles": [
+        671
+      ]
+    },
+    {
+      "cluster_id": "ALL-191",
+      "member_count": 9,
+      "representative_article_id": 932,
+      "articles": [
+        932
+      ]
+    },
+    {
+      "cluster_id": "ALL-196",
+      "member_count": 9,
+      "representative_article_id": 298,
+      "articles": [
+        298
+      ]
+    },
+    {
+      "cluster_id": "ALL-475",
+      "member_count": 9,
+      "representative_article_id": 4781,
+      "articles": [
+        4781
+      ]
+    },
+    {
+      "cluster_id": "ALL-13",
+      "member_count": 9,
+      "representative_article_id": 921,
+      "articles": [
+        921
+      ]
+    },
+    {
+      "cluster_id": "ALL-130",
+      "member_count": 9,
+      "representative_article_id": 2336,
+      "articles": [
+        2336
+      ]
+    },
+    {
+      "cluster_id": "ALL-48",
+      "member_count": 9,
+      "representative_article_id": 702,
+      "articles": [
+        702
+      ]
+    },
+    {
+      "cluster_id": "ALL-98",
+      "member_count": 9,
+      "representative_article_id": 2388,
+      "articles": [
+        2388
+      ]
+    },
+    {
+      "cluster_id": "ALL-316",
+      "member_count": 9,
+      "representative_article_id": 4116,
+      "articles": [
+        4116
+      ]
+    },
+    {
+      "cluster_id": "ALL-41",
+      "member_count": 9,
+      "representative_article_id": 1188,
+      "articles": [
+        1188
+      ]
+    },
+    {
+      "cluster_id": "ALL-729",
+      "member_count": 8,
+      "representative_article_id": 3395,
+      "articles": [
+        3395
+      ]
+    },
+    {
+      "cluster_id": "ALL-172",
+      "member_count": 8,
+      "representative_article_id": 365,
+      "articles": [
+        365
+      ]
+    },
+    {
+      "cluster_id": "ALL-355",
+      "member_count": 8,
+      "representative_article_id": 4244,
+      "articles": [
+        4244
+      ]
+    },
+    {
+      "cluster_id": "ALL-392",
+      "member_count": 8,
+      "representative_article_id": 3260,
+      "articles": [
+        3260
+      ]
+    },
+    {
+      "cluster_id": "ALL-429",
+      "member_count": 7,
+      "representative_article_id": 2011,
+      "articles": [
+        2011
+      ]
+    },
+    {
+      "cluster_id": "ALL-336",
+      "member_count": 7,
+      "representative_article_id": 3607,
+      "articles": [
+        3607
+      ]
+    },
+    {
+      "cluster_id": "ALL-465",
+      "member_count": 7,
+      "representative_article_id": 201,
+      "articles": [
+        201
+      ]
+    },
+    {
+      "cluster_id": "ALL-113",
+      "member_count": 7,
+      "representative_article_id": 261,
+      "articles": [
+        261
+      ]
+    },
+    {
+      "cluster_id": "ALL-199",
+      "member_count": 7,
+      "representative_article_id": 4507,
+      "articles": [
+        4507
+      ]
+    },
+    {
+      "cluster_id": "ALL-259",
+      "member_count": 7,
+      "representative_article_id": 588,
+      "articles": [
+        588
+      ]
+    },
+    {
+      "cluster_id": "ALL-914",
+      "member_count": 7,
+      "representative_article_id": 4329,
+      "articles": [
+        4329
+      ]
+    },
+    {
+      "cluster_id": "ALL-607",
+      "member_count": 7,
+      "representative_article_id": 1019,
+      "articles": [
+        1019
+      ]
+    },
+    {
+      "cluster_id": "ALL-6",
+      "member_count": 6,
+      "representative_article_id": 2521,
+      "articles": [
+        2521
+      ]
+    },
+    {
+      "cluster_id": "ALL-68",
+      "member_count": 6,
+      "representative_article_id": 2827,
+      "articles": [
+        2827
+      ]
+    },
+    {
+      "cluster_id": "ALL-131",
+      "member_count": 6,
+      "representative_article_id": 1300,
+      "articles": [
+        1300
+      ]
+    },
+    {
+      "cluster_id": "ALL-99",
+      "member_count": 6,
+      "representative_article_id": 3197,
+      "articles": [
+        3197
+      ]
+    },
+    {
+      "cluster_id": "ALL-9",
+      "member_count": 6,
+      "representative_article_id": 4294,
+      "articles": [
+        4294
+      ]
+    },
+    {
+      "cluster_id": "ALL-720",
+      "member_count": 6,
+      "representative_article_id": 2093,
+      "articles": [
+        2093
+      ]
+    },
+    {
+      "cluster_id": "ALL-684",
+      "member_count": 6,
+      "representative_article_id": 4053,
+      "articles": [
+        4053
+      ]
+    },
+    {
+      "cluster_id": "ALL-357",
+      "member_count": 6,
+      "representative_article_id": 3541,
+      "articles": [
+        3541
+      ]
+    },
+    {
+      "cluster_id": "ALL-545",
+      "member_count": 6,
+      "representative_article_id": 4247,
+      "articles": [
+        4247
+      ]
+    },
+    {
+      "cluster_id": "ALL-178",
+      "member_count": 6,
+      "representative_article_id": 3305,
+      "articles": [
+        3305
+      ]
+    },
+    {
+      "cluster_id": "ALL-303",
+      "member_count": 6,
+      "representative_article_id": 1765,
+      "articles": [
+        1765
+      ]
+    },
+    {
+      "cluster_id": "ALL-85",
+      "member_count": 6,
+      "representative_article_id": 2907,
+      "articles": [
+        2907
+      ]
+    },
+    {
+      "cluster_id": "ALL-349",
+      "member_count": 6,
+      "representative_article_id": 1968,
+      "articles": [
+        1968
+      ]
+    },
+    {
+      "cluster_id": "ALL-373",
+      "member_count": 6,
+      "representative_article_id": 4687,
+      "articles": [
+        4687
+      ]
+    },
+    {
+      "cluster_id": "ALL-129",
+      "member_count": 6,
+      "representative_article_id": 4965,
+      "articles": [
+        4965
+      ]
+    },
+    {
+      "cluster_id": "ALL-1174",
+      "member_count": 5,
+      "representative_article_id": 4285,
+      "articles": [
+        4285
+      ]
+    },
+    {
+      "cluster_id": "ALL-767",
+      "member_count": 5,
+      "representative_article_id": 224,
+      "articles": [
+        224
+      ]
+    },
+    {
+      "cluster_id": "ALL-36",
+      "member_count": 5,
+      "representative_article_id": 1454,
+      "articles": [
+        1454
+      ]
+    },
+    {
+      "cluster_id": "ALL-398",
+      "member_count": 5,
+      "representative_article_id": 5128,
+      "articles": [
+        5128
+      ]
+    },
+    {
+      "cluster_id": "ALL-3",
+      "member_count": 5,
+      "representative_article_id": 2679,
+      "articles": [
+        2679
+      ]
+    },
+    {
+      "cluster_id": "ALL-442",
+      "member_count": 5,
+      "representative_article_id": 2217,
+      "articles": [
+        2217
+      ]
+    },
+    {
+      "cluster_id": "ALL-999",
+      "member_count": 5,
+      "representative_article_id": 250,
+      "articles": [
+        250
+      ]
+    },
+    {
+      "cluster_id": "ALL-8",
+      "member_count": 5,
+      "representative_article_id": 311,
+      "articles": [
+        311
+      ]
+    },
+    {
+      "cluster_id": "ALL-201",
+      "member_count": 5,
+      "representative_article_id": 370,
+      "articles": [
+        370
+      ]
+    },
+    {
+      "cluster_id": "ALL-257",
+      "member_count": 5,
+      "representative_article_id": 724,
+      "articles": [
+        724
+      ]
+    },
+    {
+      "cluster_id": "ALL-243",
+      "member_count": 5,
+      "representative_article_id": 3145,
+      "articles": [
+        3145
+      ]
+    },
+    {
+      "cluster_id": "ALL-19",
+      "member_count": 5,
+      "representative_article_id": 3388,
+      "articles": [
+        3388
+      ]
+    },
+    {
+      "cluster_id": "ALL-374",
+      "member_count": 5,
+      "representative_article_id": 575,
+      "articles": [
+        575
+      ]
+    },
+    {
+      "cluster_id": "ALL-125",
+      "member_count": 5,
+      "representative_article_id": 3941,
+      "articles": [
+        3941
+      ]
+    },
+    {
+      "cluster_id": "ALL-123",
+      "member_count": 5,
+      "representative_article_id": 874,
+      "articles": [
+        874
+      ]
+    },
+    {
+      "cluster_id": "ALL-214",
+      "member_count": 5,
+      "representative_article_id": 4978,
+      "articles": [
+        4978
+      ]
+    },
+    {
+      "cluster_id": "ALL-219",
+      "member_count": 5,
+      "representative_article_id": 2429,
+      "articles": [
+        2429
+      ]
+    },
+    {
+      "cluster_id": "ALL-598",
+      "member_count": 5,
+      "representative_article_id": 4711,
+      "articles": [
+        4711
+      ]
+    },
+    {
+      "cluster_id": "ALL-119",
+      "member_count": 5,
+      "representative_article_id": 3743,
+      "articles": [
+        3743
+      ]
+    },
+    {
+      "cluster_id": "ALL-356",
+      "member_count": 5,
+      "representative_article_id": 3747,
+      "articles": [
+        3747
+      ]
+    },
+    {
+      "cluster_id": "ALL-380",
+      "member_count": 5,
+      "representative_article_id": 2395,
+      "articles": [
+        2395
+      ]
+    },
+    {
+      "cluster_id": "ALL-106",
+      "member_count": 5,
+      "representative_article_id": 4188,
+      "articles": [
+        4188
+      ]
+    },
+    {
+      "cluster_id": "ALL-353",
+      "member_count": 5,
+      "representative_article_id": 5249,
+      "articles": [
+        5249
+      ]
+    },
+    {
+      "cluster_id": "ALL-853",
+      "member_count": 5,
+      "representative_article_id": 2476,
+      "articles": [
+        2476
+      ]
+    },
+    {
+      "cluster_id": "ALL-861",
+      "member_count": 5,
+      "representative_article_id": 4722,
+      "articles": [
+        4722
+      ]
+    },
+    {
+      "cluster_id": "ALL-391",
+      "member_count": 5,
+      "representative_article_id": 4836,
+      "articles": [
+        4836
+      ]
+    },
+    {
+      "cluster_id": "ALL-326",
+      "member_count": 4,
+      "representative_article_id": 5323,
+      "articles": [
+        5323
+      ]
+    },
+    {
+      "cluster_id": "ALL-485",
+      "member_count": 4,
+      "representative_article_id": 3148,
+      "articles": [
+        3148
+      ]
+    },
+    {
+      "cluster_id": "ALL-673",
+      "member_count": 4,
+      "representative_article_id": 4838,
+      "articles": [
+        4838
+      ]
+    },
+    {
+      "cluster_id": "ALL-978",
+      "member_count": 4,
+      "representative_article_id": 3042,
+      "articles": [
+        3042
+      ]
+    }
+  ],
+  "agent_feed": [
+    {
+      "article_id": 4496,
+      "title": "兆新股份业绩快报：2025年净利4253.86万元 同比扭亏为盈",
+      "summary": "兆新股份业绩快报：2025年净利4253.86万元 同比扭亏为盈 【兆新股份业绩快报：2025年净利4253.86万元 同比扭亏为盈】财联社3月10日电，兆新股份(002256.SZ)发布2025年度业绩快报，2025年度实现营业总收入4.97亿元，同比增长43.4%；归属于上市公司股东的净利润4253.86万元，上年同期亏损1.43亿元，同比扭亏为盈。报告期内，营收规模实现显著扩张，为整体业绩改善奠定了坚实基础。 【兆新股份业绩快报：2025年净利4253.86万元 同比扭亏为盈】财联社3月10日电，兆新股份(002256.SZ)发布2025年度业绩快报，2025年度实现营业总收入4.97亿元，同比增长43.4%；归属于上市公司股东的净利润4253.86万元，上年同期亏损1.43亿元，同比扭亏为盈。报告期内，营收规模实现显著扩张，为整体业绩改善奠定了坚实基础。",
+      "full_text": "【兆新股份业绩快报：2025年净利4253.86万元 同比扭亏为盈】财联社3月10日电，兆新股份(002256.SZ)发布2025年度业绩快报，2025年度实现营业总收入4.97亿元，同比增长43.4%；归属于上市公司股东的净利润4253.86万元，上年同期亏损1.43亿元，同比扭亏为盈。报告期内，营收规模实现显著扩张，为整体业绩改善奠定了坚实基础。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-7",
+      "importance_score": 45.0,
+      "sentiment_value": 0.5,
+      "sentiment_score": 1022.0,
+      "cluster_size": 2044,
+      "url": "tushare://cls/2026-03-10 17:40:19",
+      "publish_time": "2026-03-10T17:40:19",
+      "dossier_path": "reports/articles/2026-03-11/article_4496.json"
+    },
+    {
+      "article_id": 4463,
+      "title": "【广东：加快发展L3、L4等高阶自动驾驶 部署建设若干全场景",
+      "summary": "【广东：加快发展L3、L4等高阶自动驾驶 部署建设若干全场景 【广东：加快发展L3、L4等高阶自动驾驶 部署建设若干全场景全域无人交通试验“安全沙箱”】广东省人民政府办公厅印发《广东省加快培育发展新赛道引领现代化产业体系建设行动规划（2026—2035年）》。规划提出，加快推动自动驾驶核心算法、算力芯片和传感元件等关键核心技术攻关，强化感知、决策、通信等关键环节创新能力。持续提升L2级辅助驾驶能力，加快发展L3、L4等 【广东：加快发展L3、L4等高阶自动驾驶 部署建设若干全场景全域无人交通试验“安全沙箱”】广东省人民政府办公厅印发《广东省加快培育发展新赛道引领现代化产业体系建设行动规划（2026—2035年）》。规划提出，加快推动自动驾驶核心算法、算力芯片和传感元件等关键核心技术攻关，强化感知、决策、通信等关键环节创新能力。持续提升L2级辅助驾驶能力，加快发展L3、L4等高阶自动驾驶。部署建设若干全场景全域无人交通试验“安全沙箱”，开展全系统应用验证。",
+      "full_text": "【广东：加快发展L3、L4等高阶自动驾驶 部署建设若干全场景全域无人交通试验“安全沙箱”】广东省人民政府办公厅印发《广东省加快培育发展新赛道引领现代化产业体系建设行动规划（2026—2035年）》。规划提出，加快推动自动驾驶核心算法、算力芯片和传感元件等关键核心技术攻关，强化感知、决策、通信等关键环节创新能力。持续提升L2级辅助驾驶能力，加快发展L3、L4等高阶自动驾驶。部署建设若干全场景全域无人交通试验“安全沙箱”，开展全系统应用验证。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-25",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 48,
+      "url": "tushare://sina/2026-03-10 17:44:07",
+      "publish_time": "2026-03-10T17:44:07",
+      "dossier_path": "reports/articles/2026-03-11/article_4463.json"
+    },
+    {
+      "article_id": 3457,
+      "title": "华利集团：2025年净利润同比下降16.50% 拟每10股派11元",
+      "summary": "华利集团：2025年净利润同比下降16.50% 拟每10股派11元 【华利集团：2025年净利润同比下降16.50% 拟每10股派11元】财联社3月10日电，华利集团(300979.SZ)公告称，2025年营业总收入249.80亿元，同比增长4.06%；净利润32.07亿元，同比下降16.50%。公司收到控股股东俊耀集团有限公司提议的2025年度利润分配预案，以总股本11.67亿股为基数，每10股派11元（含税），合计派现1 【华利集团：2025年净利润同比下降16.50% 拟每10股派11元】财联社3月10日电，华利集团(300979.SZ)公告称，2025年营业总收入249.80亿元，同比增长4.06%；净利润32.07亿元，同比下降16.50%。公司收到控股股东俊耀集团有限公司提议的2025年度利润分配预案，以总股本11.67亿股为基数，每10股派11元（含税），合计派现12.84亿元。",
+      "full_text": "【华利集团：2025年净利润同比下降16.50% 拟每10股派11元】财联社3月10日电，华利集团(300979.SZ)公告称，2025年营业总收入249.80亿元，同比增长4.06%；净利润32.07亿元，同比下降16.50%。公司收到控股股东俊耀集团有限公司提议的2025年度利润分配预案，以总股本11.67亿股为基数，每10股派11元（含税），合计派现12.84亿元。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-104",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 14.0,
+      "cluster_size": 42,
+      "url": "tushare://cls/2026-03-10 20:40:38",
+      "publish_time": "2026-03-10T20:40:38",
+      "dossier_path": "reports/articles/2026-03-11/article_3457.json"
+    },
+    {
+      "article_id": 2387,
+      "title": "美国银行联席总裁迪恩·阿萨纳西娅表示，信贷质量仍保持良好状态",
+      "summary": "美国银行联席总裁迪恩·阿萨纳西娅表示，信贷质量仍保持良好状态 美国银行联席总裁迪恩·阿萨纳西娅表示，信贷质量仍保持良好状态。 美国银行联席总裁迪恩·阿萨纳西娅表示，信贷质量仍保持良好状态。",
+      "full_text": "美国银行联席总裁迪恩·阿萨纳西娅表示，信贷质量仍保持良好状态。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-16",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 42,
+      "url": "tushare://sina/2026-03-11 01:28:08",
+      "publish_time": "2026-03-11T01:28:08",
+      "dossier_path": "reports/articles/2026-03-11/article_2387.json"
+    },
+    {
+      "article_id": 2598,
+      "title": "印度航空宣布分阶段上调其国内和国际航线的燃油附加费",
+      "summary": "印度航空宣布分阶段上调其国内和国际航线的燃油附加费 印度航空宣布分阶段上调其国内和国际航线的燃油附加费；新的燃油附加费将分三个阶段实施，涵盖所有航班的旅行，包括印度航空快运运营的航班。 印度航空宣布分阶段上调其国内和国际航线的燃油附加费；新的燃油附加费将分三个阶段实施，涵盖所有航班的旅行，包括印度航空快运运营的航班。",
+      "full_text": "印度航空宣布分阶段上调其国内和国际航线的燃油附加费；新的燃油附加费将分三个阶段实施，涵盖所有航班的旅行，包括印度航空快运运营的航班。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-139",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 24,
+      "url": "tushare://jinrongjie/2026-03-11 00:18:46",
+      "publish_time": "2026-03-11T00:18:46",
+      "dossier_path": "reports/articles/2026-03-11/article_2598.json"
+    },
+    {
+      "article_id": 1,
+      "title": "德国2月CPI终值环比增长0.20%，预期0.20%，前值0",
+      "summary": "德国2月CPI终值环比增长0.20%，预期0.20%，前值0 德国2月CPI终值环比增长0.20%，预期0.20%，前值0.20%。 德国2月CPI终值环比增长0.20%，预期0.20%，前值0.20%。",
+      "full_text": "德国2月CPI终值环比增长0.20%，预期0.20%，前值0.20%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-142",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 5.666666666666666,
+      "cluster_size": 17,
+      "url": "tushare://jinrongjie/2026-03-11 15:04:33",
+      "publish_time": "2026-03-11T15:04:33",
+      "dossier_path": "reports/articles/2026-03-11/article_1.json"
+    },
+    {
+      "article_id": 2594,
+      "title": "泽连斯基：乌克兰袭击了俄罗斯布良斯克军事工厂。",
+      "summary": "泽连斯基：乌克兰袭击了俄罗斯布良斯克军事工厂。 泽连斯基：乌克兰袭击了俄罗斯布良斯克军事工厂。 泽连斯基：乌克兰袭击了俄罗斯布良斯克军事工厂。",
+      "full_text": "泽连斯基：乌克兰袭击了俄罗斯布良斯克军事工厂。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-30",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 17,
+      "url": "tushare://sina/2026-03-11 00:18:58",
+      "publish_time": "2026-03-11T00:18:58",
+      "dossier_path": "reports/articles/2026-03-11/article_2594.json"
+    },
+    {
+      "article_id": 5252,
+      "title": "美国银行：光互连市场规模到2030年有望增长四倍至730亿美元",
+      "summary": "美国银行：光互连市场规模到2030年有望增长四倍至730亿美元 【美国银行：光互连市场规模到2030年有望增长四倍至730亿美元】美国银行在本周一发布的研报中指出，随着人工智能工作负载对传统铜导体的性能提出更高要求，光互连市场规模到2030年有望增长四倍至730亿美元。美银分析师Vivek Arya预计，英伟达将引领这场变革，可能成为首家将传统铜基服务器背板更换为CPO(共封装光学)的集成系统供应商。 【美国银行：光互连市场规模到2030年有望增长四倍至730亿美元】美国银行在本周一发布的研报中指出，随着人工智能工作负载对传统铜导体的性能提出更高要求，光互连市场规模到2030年有望增长四倍至730亿美元。美银分析师Vivek Arya预计，英伟达将引领这场变革，可能成为首家将传统铜基服务器背板更换为CPO(共封装光学)的集成系统供应商。",
+      "full_text": "【美国银行：光互连市场规模到2030年有望增长四倍至730亿美元】美国银行在本周一发布的研报中指出，随着人工智能工作负载对传统铜导体的性能提出更高要求，光互连市场规模到2030年有望增长四倍至730亿美元。美银分析师Vivek Arya预计，英伟达将引领这场变革，可能成为首家将传统铜基服务器背板更换为CPO(共封装光学)的集成系统供应商。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-78",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 5.666666666666666,
+      "cluster_size": 17,
+      "url": "tushare://eastmoney/2026-03-10 15:42:23",
+      "publish_time": "2026-03-10T15:42:23",
+      "dossier_path": "reports/articles/2026-03-11/article_5252.json"
+    },
+    {
+      "article_id": 2439,
+      "title": "财联社3月11日电，亚马逊债券发行获得投资者大约1260亿美",
+      "summary": "财联社3月11日电，亚马逊债券发行获得投资者大约1260亿美 财联社3月11日电，亚马逊债券发行获得投资者大约1260亿美元认购。 财联社3月11日电，亚马逊债券发行获得投资者大约1260亿美元认购。",
+      "full_text": "财联社3月11日电，亚马逊债券发行获得投资者大约1260亿美元认购。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-73",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 16,
+      "url": "tushare://cls/2026-03-11 01:12:34",
+      "publish_time": "2026-03-11T01:12:34",
+      "dossier_path": "reports/articles/2026-03-11/article_2439.json"
+    },
+    {
+      "article_id": 2682,
+      "title": "新兴市场外汇、股票有望创2022年11月份以来最大单日涨幅",
+      "summary": "新兴市场外汇、股票有望创2022年11月份以来最大单日涨幅 新兴市场外汇、股票有望创2022年11月份以来最大单日涨幅。 新兴市场外汇、股票有望创2022年11月份以来最大单日涨幅。",
+      "full_text": "新兴市场外汇、股票有望创2022年11月份以来最大单日涨幅。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-29",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 16,
+      "url": "tushare://eastmoney/2026-03-10 23:57:11",
+      "publish_time": "2026-03-10T23:57:11",
+      "dossier_path": "reports/articles/2026-03-11/article_2682.json"
+    },
+    {
+      "article_id": 320,
+      "title": "中东战火致化肥运输受阻 美国农民“雪上加霜”",
+      "summary": "中东战火致化肥运输受阻 美国农民“雪上加霜” 中东战火致化肥运输受阻美国农民“雪上加霜”|据新华社，中东战事延宕影响化肥运输，进而影响国际市场化肥供应。随着播种季临近，美国国内化肥价格上涨似成定局，这令本已受特朗普政府关税政策和农产品价格低迷冲击的美国农民“雪上加霜”。法新社10日援引市场服务机构克普勒公司数据报道，全球约33%的化肥运输经霍尔木兹海峡，但目前这一重要航运通道航运风险激增。美国肥料研究所 中东战火致化肥运输受阻美国农民“雪上加霜”|据新华社，中东战事延宕影响化肥运输，进而影响国际市场化肥供应。随着播种季临近，美国国内化肥价格上涨似成定局，这令本已受特朗普政府关税政策和农产品价格低迷冲击的美国农民“雪上加霜”。法新社10日援引市场服务机构克普勒公司数据报道，全球约33%的化肥运输经霍尔木兹海峡，但目前这一重要航运通道航运风险激增。美国肥料研究所首席经济学家韦罗妮卡·奈伊说，美国约35%的化肥依赖进口，其中包括来自中东地区的磷肥和氮肥。2月27日至3月6日这一周，氮肥之一尿素的价格上涨了近30%。",
+      "full_text": "中东战火致化肥运输受阻美国农民“雪上加霜”|据新华社，中东战事延宕影响化肥运输，进而影响国际市场化肥供应。随着播种季临近，美国国内化肥价格上涨似成定局，这令本已受特朗普政府关税政策和农产品价格低迷冲击的美国农民“雪上加霜”。法新社10日援引市场服务机构克普勒公司数据报道，全球约33%的化肥运输经霍尔木兹海峡，但目前这一重要航运通道航运风险激增。美国肥料研究所首席经济学家韦罗妮卡·奈伊说，美国约35%的化肥依赖进口，其中包括来自中东地区的磷肥和氮肥。2月27日至3月6日这一周，氮肥之一尿素的价格上涨了近30%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-80",
+      "importance_score": 61.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 5.0,
+      "cluster_size": 15,
+      "url": "tushare://yicai/2026-03-11 13:59:24",
+      "publish_time": "2026-03-11T13:59:24",
+      "dossier_path": "reports/articles/2026-03-11/article_320.json"
+    },
+    {
+      "article_id": 1517,
+      "title": "【屠海鸣委员：去年港交所新股募资总额居全球第一】在3月11日",
+      "summary": "【屠海鸣委员：去年港交所新股募资总额居全球第一】在3月11日 【屠海鸣委员：去年港交所新股募资总额居全球第一】在3月11日举行的全国政协十四届四次会议第三场“委员通道”上，全国政协港澳台侨委员会副主任屠海鸣委员说，2025年，香港交易所的上市锣声平均每三天敲响一次，有119家企业在港上市，新股募资总额居全球第一。（新华社） 【屠海鸣委员：去年港交所新股募资总额居全球第一】在3月11日举行的全国政协十四届四次会议第三场“委员通道”上，全国政协港澳台侨委员会副主任屠海鸣委员说，2025年，香港交易所的上市锣声平均每三天敲响一次，有119家企业在港上市，新股募资总额居全球第一。（新华社）",
+      "full_text": "【屠海鸣委员：去年港交所新股募资总额居全球第一】在3月11日举行的全国政协十四届四次会议第三场“委员通道”上，全国政协港澳台侨委员会副主任屠海鸣委员说，2025年，香港交易所的上市锣声平均每三天敲响一次，有119家企业在港上市，新股募资总额居全球第一。（新华社）",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-44",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 15,
+      "url": "tushare://sina/2026-03-11 08:33:20",
+      "publish_time": "2026-03-11T08:33:20",
+      "dossier_path": "reports/articles/2026-03-11/article_1517.json"
+    },
+    {
+      "article_id": 3557,
+      "title": "达刚控股：英奇管理计划拟减持不超3%公司股份",
+      "summary": "达刚控股：英奇管理计划拟减持不超3%公司股份 达刚控股：英奇管理计划拟减持不超3%公司股份|达刚控股公告，公司股东英奇管理计划自本减持计划公告之日起15个交易日后的3个月内（即自2026年4月1日至2026年6月30日）通过集中竞价交易方式及大宗交易方式减持公司股份，减持数量合计不超过952万股（约占公司总股本的3%）。 达刚控股：英奇管理计划拟减持不超3%公司股份|达刚控股公告，公司股东英奇管理计划自本减持计划公告之日起15个交易日后的3个月内（即自2026年4月1日至2026年6月30日）通过集中竞价交易方式及大宗交易方式减持公司股份，减持数量合计不超过952万股（约占公司总股本的3%）。",
+      "full_text": "达刚控股：英奇管理计划拟减持不超3%公司股份|达刚控股公告，公司股东英奇管理计划自本减持计划公告之日起15个交易日后的3个月内（即自2026年4月1日至2026年6月30日）通过集中竞价交易方式及大宗交易方式减持公司股份，减持数量合计不超过952万股（约占公司总股本的3%）。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-110",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 15,
+      "url": "tushare://yicai/2026-03-10 20:24:12",
+      "publish_time": "2026-03-10T20:24:12",
+      "dossier_path": "reports/articles/2026-03-11/article_3557.json"
+    },
+    {
+      "article_id": 31,
+      "title": "沪深两市成交额超2.5万亿元，较上日此时放量1022亿元。",
+      "summary": "沪深两市成交额超2.5万亿元，较上日此时放量1022亿元。 沪深两市成交额超2.5万亿元，较上日此时放量1022亿元。 沪深两市成交额超2.5万亿元，较上日此时放量1022亿元。",
+      "full_text": "沪深两市成交额超2.5万亿元，较上日此时放量1022亿元。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-222",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 14,
+      "url": "tushare://sina/2026-03-11 15:00:29",
+      "publish_time": "2026-03-11T15:00:29",
+      "dossier_path": "reports/articles/2026-03-11/article_31.json"
+    },
+    {
+      "article_id": 4751,
+      "title": "印度石油公司：已采取措施提高液化石油气产量。",
+      "summary": "印度石油公司：已采取措施提高液化石油气产量。 印度石油公司：已采取措施提高液化石油气产量。 印度石油公司：已采取措施提高液化石油气产量。",
+      "full_text": "印度石油公司：已采取措施提高液化石油气产量。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-205",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 14,
+      "url": "tushare://sina/2026-03-10 17:01:46",
+      "publish_time": "2026-03-10T17:01:46",
+      "dossier_path": "reports/articles/2026-03-11/article_4751.json"
+    },
+    {
+      "article_id": 1548,
+      "title": "三星、SK将注销140亿美元库存股",
+      "summary": "三星、SK将注销140亿美元库存股 三星电子和SK集团宣布计划注销合计20.8万亿韩元（约合141亿美元）的库存股。 三星电子和SK集团宣布计划注销合计20.8万亿韩元（约合141亿美元）的库存股。",
+      "full_text": "三星电子和SK集团宣布计划注销合计20.8万亿韩元（约合141亿美元）的库存股。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-517",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 14,
+      "url": "tushare://eastmoney/2026-03-11 08:23:07",
+      "publish_time": "2026-03-11T08:23:07",
+      "dossier_path": "reports/articles/2026-03-11/article_1548.json"
+    },
+    {
+      "article_id": 4764,
+      "title": "【京东推出OpenClaw远程部署专项服务】京东推出“Ope",
+      "summary": "【京东推出OpenClaw远程部署专项服务】京东推出“Ope 【京东推出OpenClaw远程部署专项服务】京东推出“OpenClaw远程部署专项服务”，目前，该服务已在京东3C数码服务自营旗舰店上线。消费者下单该服务后，京东平台的认证工程师将为Windows用户全程远程代操作，30分钟内完成配置，规避部署过程中可能出现的技术漏洞。 【京东推出OpenClaw远程部署专项服务】京东推出“OpenClaw远程部署专项服务”，目前，该服务已在京东3C数码服务自营旗舰店上线。消费者下单该服务后，京东平台的认证工程师将为Windows用户全程远程代操作，30分钟内完成配置，规避部署过程中可能出现的技术漏洞。",
+      "full_text": "【京东推出OpenClaw远程部署专项服务】京东推出“OpenClaw远程部署专项服务”，目前，该服务已在京东3C数码服务自营旗舰店上线。消费者下单该服务后，京东平台的认证工程师将为Windows用户全程远程代操作，30分钟内完成配置，规避部署过程中可能出现的技术漏洞。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-154",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 14,
+      "url": "tushare://sina/2026-03-10 17:00:03",
+      "publish_time": "2026-03-10T17:00:03",
+      "dossier_path": "reports/articles/2026-03-11/article_4764.json"
+    },
+    {
+      "article_id": 2795,
+      "title": "俄伊外长就中东局势发展交换意见",
+      "summary": "俄伊外长就中东局势发展交换意见 俄罗斯外交部10日发布通报说，俄罗斯外交部长拉夫罗夫与伊朗外交部长阿拉格齐通电话，双方就中东局势发展交换意见。通报说，自美国和以色列对伊朗发动无端侵略以来，中东局势急剧恶化。拉夫罗夫重申了支持迅速缓和局势、回归政治外交解决的原则立场。他还表示，俄罗斯将继续致力于促成这一进程，同时兼顾伊朗及其周边国家的安全利益。（新华社） 俄罗斯外交部10日发布通报说，俄罗斯外交部长拉夫罗夫与伊朗外交部长阿拉格齐通电话，双方就中东局势发展交换意见。通报说，自美国和以色列对伊朗发动无端侵略以来，中东局势急剧恶化。拉夫罗夫重申了支持迅速缓和局势、回归政治外交解决的原则立场。他还表示，俄罗斯将继续致力于促成这一进程，同时兼顾伊朗及其周边国家的安全利益。（新华社）",
+      "full_text": "俄罗斯外交部10日发布通报说，俄罗斯外交部长拉夫罗夫与伊朗外交部长阿拉格齐通电话，双方就中东局势发展交换意见。通报说，自美国和以色列对伊朗发动无端侵略以来，中东局势急剧恶化。拉夫罗夫重申了支持迅速缓和局势、回归政治外交解决的原则立场。他还表示，俄罗斯将继续致力于促成这一进程，同时兼顾伊朗及其周边国家的安全利益。（新华社）",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-45",
+      "importance_score": 53.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 12,
+      "url": "tushare://jinrongjie/2026-03-10 23:21:53",
+      "publish_time": "2026-03-10T23:21:53",
+      "dossier_path": "reports/articles/2026-03-11/article_2795.json"
+    },
+    {
+      "article_id": 2510,
+      "title": "波音公司表示 CFM发动机订单满足2026年及2027年初的需求",
+      "summary": "波音公司表示 CFM发动机订单满足2026年及2027年初的需求 波音公司表示，CFM发动机订单满足2026年及2027年初的需求。 波音公司表示，CFM发动机订单满足2026年及2027年初的需求。",
+      "full_text": "波音公司表示，CFM发动机订单满足2026年及2027年初的需求。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-441",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 12,
+      "url": "tushare://eastmoney/2026-03-11 00:51:37",
+      "publish_time": "2026-03-11T00:51:37",
+      "dossier_path": "reports/articles/2026-03-11/article_2510.json"
+    },
+    {
+      "article_id": 672,
+      "title": "标普500指数期货涨幅扩大至0.5%。",
+      "summary": "标普500指数期货涨幅扩大至0.5%。 标普500指数期货涨幅扩大至0.5%。 标普500指数期货涨幅扩大至0.5%。",
+      "full_text": "标普500指数期货涨幅扩大至0.5%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-553",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 12,
+      "url": "tushare://sina/2026-03-11 11:47:43",
+      "publish_time": "2026-03-11T11:47:43",
+      "dossier_path": "reports/articles/2026-03-11/article_672.json"
+    },
+    {
+      "article_id": 705,
+      "title": "半日主力资金丨加仓电力设备股 抛售国防军工股",
+      "summary": "半日主力资金丨加仓电力设备股 抛售国防军工股 半日主力资金丨加仓电力设备股抛售国防军工股|主力资金早间净流入电力设备、建筑装饰、公用事业等板块，净流出国防军工、有色金属、传媒等板块。具体到个股来看，阳光电源、中国能建、宁德时代获净流入41.93亿元、34.17亿元、20.98亿元。净流出方面，东山精密、天孚通信、中国西电遭抛售8.39亿元、6.97亿元、6.44亿元。 半日主力资金丨加仓电力设备股抛售国防军工股|主力资金早间净流入电力设备、建筑装饰、公用事业等板块，净流出国防军工、有色金属、传媒等板块。具体到个股来看，阳光电源、中国能建、宁德时代获净流入41.93亿元、34.17亿元、20.98亿元。净流出方面，东山精密、天孚通信、中国西电遭抛售8.39亿元、6.97亿元、6.44亿元。",
+      "full_text": "半日主力资金丨加仓电力设备股抛售国防军工股|主力资金早间净流入电力设备、建筑装饰、公用事业等板块，净流出国防军工、有色金属、传媒等板块。具体到个股来看，阳光电源、中国能建、宁德时代获净流入41.93亿元、34.17亿元、20.98亿元。净流出方面，东山精密、天孚通信、中国西电遭抛售8.39亿元、6.97亿元、6.44亿元。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-55",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 12,
+      "url": "tushare://yicai/2026-03-11 11:36:07",
+      "publish_time": "2026-03-11T11:36:07",
+      "dossier_path": "reports/articles/2026-03-11/article_705.json"
+    },
+    {
+      "article_id": 4404,
+      "title": "腾讯大股东Prosus股价一度攀升10%",
+      "summary": "腾讯大股东Prosus股价一度攀升10% 腾讯大股东Prosus股价一度攀升10%，创2022年来最大涨幅。 腾讯大股东Prosus股价一度攀升10%，创2022年来最大涨幅。",
+      "full_text": "腾讯大股东Prosus股价一度攀升10%，创2022年来最大涨幅。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-577",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 12,
+      "url": "tushare://eastmoney/2026-03-10 17:51:44",
+      "publish_time": "2026-03-10T17:51:44",
+      "dossier_path": "reports/articles/2026-03-11/article_4404.json"
+    },
+    {
+      "article_id": 1701,
+      "title": "印尼再度发行人民币主权债券 新兴市场融资货币多元化趋势显现",
+      "summary": "印尼再度发行人民币主权债券 新兴市场融资货币多元化趋势显现 印尼再度发行人民币主权债券新兴市场融资货币多元化趋势显现|据上证报，近日，在德意志银行集团等机构协助下，印尼政府在国际资本市场发行总规模45亿美元的主权债券，其中包括92.5亿元离岸人民币债券和27亿欧元债券。这是印尼继2025年首次发行离岸人民币主权债券后，再次在国际市场推进人民币融资。市场人士表示，在熊猫债和点心债市场持续扩容的背景下，人民币融资渠道不断 印尼再度发行人民币主权债券新兴市场融资货币多元化趋势显现|据上证报，近日，在德意志银行集团等机构协助下，印尼政府在国际资本市场发行总规模45亿美元的主权债券，其中包括92.5亿元离岸人民币债券和27亿欧元债券。这是印尼继2025年首次发行离岸人民币主权债券后，再次在国际市场推进人民币融资。市场人士表示，在熊猫债和点心债市场持续扩容的背景下，人民币融资渠道不断拓宽，新兴市场国家正更加积极探索人民币融资，以推动外债结构多元化。",
+      "full_text": "印尼再度发行人民币主权债券新兴市场融资货币多元化趋势显现|据上证报，近日，在德意志银行集团等机构协助下，印尼政府在国际资本市场发行总规模45亿美元的主权债券，其中包括92.5亿元离岸人民币债券和27亿欧元债券。这是印尼继2025年首次发行离岸人民币主权债券后，再次在国际市场推进人民币融资。市场人士表示，在熊猫债和点心债市场持续扩容的背景下，人民币融资渠道不断拓宽，新兴市场国家正更加积极探索人民币融资，以推动外债结构多元化。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-102",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 11,
+      "url": "tushare://yicai/2026-03-11 07:51:14",
+      "publish_time": "2026-03-11T07:51:14",
+      "dossier_path": "reports/articles/2026-03-11/article_1701.json"
+    },
+    {
+      "article_id": 3069,
+      "title": "莱斯库尔：七国集团（G7）表示，如有必要，已准备好动用石油储",
+      "summary": "莱斯库尔：七国集团（G7）表示，如有必要，已准备好动用石油储 莱斯库尔：七国集团（G7）表示，如有必要，已准备好动用石油储备。 莱斯库尔：七国集团（G7）表示，如有必要，已准备好动用石油储备。",
+      "full_text": "莱斯库尔：七国集团（G7）表示，如有必要，已准备好动用石油储备。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-81",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 11,
+      "url": "tushare://sina/2026-03-10 22:07:18",
+      "publish_time": "2026-03-10T22:07:18",
+      "dossier_path": "reports/articles/2026-03-11/article_3069.json"
+    },
+    {
+      "article_id": 4658,
+      "title": "【油价下跌后欧洲航空公司股价收复失地】油价跌至每桶90美元区",
+      "summary": "【油价下跌后欧洲航空公司股价收复失地】油价跌至每桶90美元区 【油价下跌后欧洲航空公司股价收复失地】油价跌至每桶90美元区间低位后，欧洲航空公司股价正在上涨。维兹航空股价大涨7.7%，德国汉莎航空紧随其后，上涨6.7%。法航荷航上涨5.9%，旗下拥有西班牙国家航空和英国航空的International Consolidated Airlines Group上涨5.2%。瑞安航空、易捷航空和Jet2分别上涨3.9%、3. 【油价下跌后欧洲航空公司股价收复失地】油价跌至每桶90美元区间低位后，欧洲航空公司股价正在上涨。维兹航空股价大涨7.7%，德国汉莎航空紧随其后，上涨6.7%。法航荷航上涨5.9%，旗下拥有西班牙国家航空和英国航空的International Consolidated Airlines Group上涨5.2%。瑞安航空、易捷航空和Jet2分别上涨3.9%、3.5%和2.3%。摩根大通表示，油价飙升可能对进行了燃油对冲的欧洲旗舰航空公司有利，这与未进行对冲的美国航空公司不同，后者不得不提价以抵消更高的成本。不过，他们表示，由于会削弱消费者支出能力并降低经济增长，伊朗战争的长期化和油价的持续走高将对整个行业产生负面影响。",
+      "full_text": "【油价下跌后欧洲航空公司股价收复失地】油价跌至每桶90美元区间低位后，欧洲航空公司股价正在上涨。维兹航空股价大涨7.7%，德国汉莎航空紧随其后，上涨6.7%。法航荷航上涨5.9%，旗下拥有西班牙国家航空和英国航空的International Consolidated Airlines Group上涨5.2%。瑞安航空、易捷航空和Jet2分别上涨3.9%、3.5%和2.3%。摩根大通表示，油价飙升可能对进行了燃油对冲的欧洲旗舰航空公司有利，这与未进行对冲的美国航空公司不同，后者不得不提价以抵消更高的成本。不过，他们表示，由于会削弱消费者支出能力并降低经济增长，伊朗战争的长期化和油价的持续走高将对整个行业产生负面影响。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-299",
+      "importance_score": 61.0,
+      "sentiment_value": -0.14285714285714285,
+      "sentiment_score": -1.4285714285714284,
+      "cluster_size": 10,
+      "url": "tushare://sina/2026-03-10 17:13:51",
+      "publish_time": "2026-03-10T17:13:51",
+      "dossier_path": "reports/articles/2026-03-11/article_4658.json"
+    },
+    {
+      "article_id": 1668,
+      "title": "中国即将发行或正在发行的国债和政策性金融债",
+      "summary": "中国即将发行或正在发行的国债和政策性金融债 中国即将发行或正在发行的国债和政策性金融债 中国即将发行或正在发行的国债和政策性金融债",
+      "full_text": "中国即将发行或正在发行的国债和政策性金融债",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-12",
+      "importance_score": 53.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 10,
+      "url": "tushare://wallstreetcn/2026-03-11 08:00:00",
+      "publish_time": "2026-03-11T08:00:00",
+      "dossier_path": "reports/articles/2026-03-11/article_1668.json"
+    },
+    {
+      "article_id": 238,
+      "title": "集邦咨询：预估CPO在AI数据中心光通信模块的渗透率将逐年成长，有机会于2030年达35%",
+      "summary": "集邦咨询：预估CPO在AI数据中心光通信模块的渗透率将逐年成长，有机会于2030年达35% 根据TrendForce集邦咨询最新高速互连市场研究，NVIDIA（英伟达）下一代的AI算力柜架构显示，未来GPU设计重心将转向更高密度的芯片互连，以及更高速的数据传输，机柜内芯片互连(Scale-Up)及跨机柜的大规模互连(Scale-Out)将成为规划数据中心的核心课题。使用铜缆的传统电气传输方案，受物理限制无法应对超大规模的数据搬运需求，光学传输方案因 根据TrendForce集邦咨询最新高速互连市场研究，NVIDIA（英伟达）下一代的AI算力柜架构显示，未来GPU设计重心将转向更高密度的芯片互连，以及更高速的数据传输，机柜内芯片互连(Scale-Up)及跨机柜的大规模互连(Scale-Out)将成为规划数据中心的核心课题。使用铜缆的传统电气传输方案，受物理限制无法应对超大规模的数据搬运需求，光学传输方案因此获得发展空间。TrendForce集邦咨询预估，CPO（共同封装光学）在AI数据中心光通信模块的渗透率将逐年成长，有机会于2030年达35%。",
+      "full_text": "根据TrendForce集邦咨询最新高速互连市场研究，NVIDIA（英伟达）下一代的AI算力柜架构显示，未来GPU设计重心将转向更高密度的芯片互连，以及更高速的数据传输，机柜内芯片互连(Scale-Up)及跨机柜的大规模互连(Scale-Out)将成为规划数据中心的核心课题。使用铜缆的传统电气传输方案，受物理限制无法应对超大规模的数据搬运需求，光学传输方案因此获得发展空间。TrendForce集邦咨询预估，CPO（共同封装光学）在AI数据中心光通信模块的渗透率将逐年成长，有机会于2030年达35%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-107",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 10,
+      "url": "tushare://wallstreetcn/2026-03-11 14:18:56",
+      "publish_time": "2026-03-11T14:18:56",
+      "dossier_path": "reports/articles/2026-03-11/article_238.json"
+    },
+    {
+      "article_id": 4554,
+      "title": "沙特阿美首席执行官：我们部分通过全球库存来满足客户需求，这些",
+      "summary": "沙特阿美首席执行官：我们部分通过全球库存来满足客户需求，这些 沙特阿美首席执行官：我们部分通过全球库存来满足客户需求，这些库存不能长期使用，但就目前而言，我们正在利用它们。 沙特阿美首席执行官：我们部分通过全球库存来满足客户需求，这些库存不能长期使用，但就目前而言，我们正在利用它们。",
+      "full_text": "沙特阿美首席执行官：我们部分通过全球库存来满足客户需求，这些库存不能长期使用，但就目前而言，我们正在利用它们。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-24",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 10,
+      "url": "tushare://sina/2026-03-10 17:31:01",
+      "publish_time": "2026-03-10T17:31:01",
+      "dossier_path": "reports/articles/2026-03-11/article_4554.json"
+    },
+    {
+      "article_id": 5262,
+      "title": "广期所品种仓单及变化如下：碳酸锂期货仓单37019手，环比上",
+      "summary": "广期所品种仓单及变化如下：碳酸锂期货仓单37019手，环比上 广期所品种仓单及变化如下：碳酸锂期货仓单37019手，环比上个交易日增加158手；多晶硅期货仓单10570手，环比上个交易日增加220手；工业硅期货仓单21340手，环比上个交易日持平。 广期所品种仓单及变化如下：碳酸锂期货仓单37019手，环比上个交易日增加158手；多晶硅期货仓单10570手，环比上个交易日增加220手；工业硅期货仓单21340手，环比上个交易日持平。",
+      "full_text": "广期所品种仓单及变化如下：碳酸锂期货仓单37019手，环比上个交易日增加158手；多晶硅期货仓单10570手，环比上个交易日增加220手；工业硅期货仓单21340手，环比上个交易日持平。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-100",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 10,
+      "url": "tushare://sina/2026-03-10 15:40:47",
+      "publish_time": "2026-03-10T15:40:47",
+      "dossier_path": "reports/articles/2026-03-11/article_5262.json"
+    },
+    {
+      "article_id": 2782,
+      "title": "伊拉克石油部发言人：伊拉克石油日产量已降至120万桶。",
+      "summary": "伊拉克石油部发言人：伊拉克石油日产量已降至120万桶。 伊拉克石油部发言人：伊拉克石油日产量已降至120万桶。 伊拉克石油部发言人：伊拉克石油日产量已降至120万桶。",
+      "full_text": "伊拉克石油部发言人：伊拉克石油日产量已降至120万桶。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-324",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 10,
+      "url": "tushare://sina/2026-03-10 23:26:08",
+      "publish_time": "2026-03-10T23:26:08",
+      "dossier_path": "reports/articles/2026-03-11/article_2782.json"
+    },
+    {
+      "article_id": 2470,
+      "title": "黎巴嫩：自3月2日以色列袭击黎巴嫩以来，死亡人数已升至570",
+      "summary": "黎巴嫩：自3月2日以色列袭击黎巴嫩以来，死亡人数已升至570 黎巴嫩：自3月2日以色列袭击黎巴嫩以来，死亡人数已升至570人。 黎巴嫩：自3月2日以色列袭击黎巴嫩以来，死亡人数已升至570人。",
+      "full_text": "黎巴嫩：自3月2日以色列袭击黎巴嫩以来，死亡人数已升至570人。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-249",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 10,
+      "url": "tushare://sina/2026-03-11 01:02:45",
+      "publish_time": "2026-03-11T01:02:45",
+      "dossier_path": "reports/articles/2026-03-11/article_2470.json"
+    },
+    {
+      "article_id": 782,
+      "title": "韩国基准股指上涨3.6%",
+      "summary": "韩国基准股指上涨3.6% 韩国基准股指上涨3.6%，至5731.41点，创3月3日以来的最高水平。 韩国基准股指上涨3.6%，至5731.41点，创3月3日以来的最高水平。",
+      "full_text": "韩国基准股指上涨3.6%，至5731.41点，创3月3日以来的最高水平。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-614",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 3.333333333333333,
+      "cluster_size": 10,
+      "url": "tushare://jinrongjie/2026-03-11 11:16:51",
+      "publish_time": "2026-03-11T11:16:51",
+      "dossier_path": "reports/articles/2026-03-11/article_782.json"
+    },
+    {
+      "article_id": 1466,
+      "title": "花旗银行称，受油价见顶和澳储行鹰派立场影响，澳元或将延续涨势",
+      "summary": "花旗银行称，受油价见顶和澳储行鹰派立场影响，澳元或将延续涨势 花旗银行称，受油价见顶和澳储行鹰派立场影响，澳元或将延续涨势。 花旗银行称，受油价见顶和澳储行鹰派立场影响，澳元或将延续涨势。",
+      "full_text": "花旗银行称，受油价见顶和澳储行鹰派立场影响，澳元或将延续涨势。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-112",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 10,
+      "url": "tushare://sina/2026-03-11 08:49:23",
+      "publish_time": "2026-03-11T08:49:23",
+      "dossier_path": "reports/articles/2026-03-11/article_1466.json"
+    },
+    {
+      "article_id": 671,
+      "title": "新加坡航空公司将取消部分飞往迪拜的航班，直至3月28日。",
+      "summary": "新加坡航空公司将取消部分飞往迪拜的航班，直至3月28日。 新加坡航空公司将取消部分飞往迪拜的航班，直至3月28日。 新加坡航空公司将取消部分飞往迪拜的航班，直至3月28日。",
+      "full_text": "新加坡航空公司将取消部分飞往迪拜的航班，直至3月28日。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-420",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 9,
+      "url": "tushare://sina/2026-03-11 11:47:51",
+      "publish_time": "2026-03-11T11:47:51",
+      "dossier_path": "reports/articles/2026-03-11/article_671.json"
+    },
+    {
+      "article_id": 932,
+      "title": "民企涌入核聚变：融资金额半年超百亿 长三角上演招商竞速",
+      "summary": "民企涌入核聚变：融资金额半年超百亿 长三角上演招商竞速 【民企涌入核聚变：融资金额半年超百亿 长三角上演招商竞速】近日，常州举办2026可控核聚变未来产业大会。记者获悉，我国民营聚变融资规模已跃居全球第二，2025年上半年更超过115亿元，而2019年之前几乎为零。会上，今创集团（603680.SH）与华中科技大学聚变与等离子体研究所签署深度合作协议，双方将围绕核聚变技术产业化开展合作。 【民企涌入核聚变：融资金额半年超百亿 长三角上演招商竞速】近日，常州举办2026可控核聚变未来产业大会。记者获悉，我国民营聚变融资规模已跃居全球第二，2025年上半年更超过115亿元，而2019年之前几乎为零。会上，今创集团（603680.SH）与华中科技大学聚变与等离子体研究所签署深度合作协议，双方将围绕核聚变技术产业化开展合作。",
+      "full_text": "【民企涌入核聚变：融资金额半年超百亿 长三角上演招商竞速】近日，常州举办2026可控核聚变未来产业大会。记者获悉，我国民营聚变融资规模已跃居全球第二，2025年上半年更超过115亿元，而2019年之前几乎为零。会上，今创集团（603680.SH）与华中科技大学聚变与等离子体研究所签署深度合作协议，双方将围绕核聚变技术产业化开展合作。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-191",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 3.0,
+      "cluster_size": 9,
+      "url": "tushare://eastmoney/2026-03-11 10:43:19",
+      "publish_time": "2026-03-11T10:43:19",
+      "dossier_path": "reports/articles/2026-03-11/article_932.json"
+    },
+    {
+      "article_id": 298,
+      "title": "腾讯云智能体开发平台涨价，部分模型结束免费公测",
+      "summary": "腾讯云智能体开发平台涨价，部分模型结束免费公测 据腾讯云，腾讯云智能体开发平台宣布自2026年3月13日起调整部分模型的计费策略，涉及GLM 5、MiniMax 2.5、Kimi 2.5等模型将结束免费公测，并开始按量计费。此外，混元系列模型Tencent HY2.0 Instruct与Tencent HY2.0 Think的价格也将有所调整。其中，HY2.0 Instruct输入价格从每千tokens 据腾讯云，腾讯云智能体开发平台宣布自2026年3月13日起调整部分模型的计费策略，涉及GLM 5、MiniMax 2.5、Kimi 2.5等模型将结束免费公测，并开始按量计费。此外，混元系列模型Tencent HY2.0 Instruct与Tencent HY2.0 Think的价格也将有所调整。其中，HY2.0 Instruct输入价格从每千tokens 0.0008元调整为0.004505元，输出价格从0.002元调整为0.01113元。HY2.0 Think输入价格从0.001元调整为0.0053元，输出价格从0.004元调整为0.0212元。套餐用户可通过套餐抵扣部分费用。",
+      "full_text": "据腾讯云，腾讯云智能体开发平台宣布自2026年3月13日起调整部分模型的计费策略，涉及GLM 5、MiniMax 2.5、Kimi 2.5等模型将结束免费公测，并开始按量计费。此外，混元系列模型Tencent HY2.0 Instruct与Tencent HY2.0 Think的价格也将有所调整。其中，HY2.0 Instruct输入价格从每千tokens 0.0008元调整为0.004505元，输出价格从0.002元调整为0.01113元。HY2.0 Think输入价格从0.001元调整为0.0053元，输出价格从0.004元调整为0.0212元。套餐用户可通过套餐抵扣部分费用。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-196",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 9,
+      "url": "tushare://wallstreetcn/2026-03-11 14:06:14",
+      "publish_time": "2026-03-11T14:06:14",
+      "dossier_path": "reports/articles/2026-03-11/article_298.json"
+    },
+    {
+      "article_id": 4781,
+      "title": "南侨食品：2月合并营业收入为1.98亿元 同比减少6.2%",
+      "summary": "南侨食品：2月合并营业收入为1.98亿元 同比减少6.2% 【南侨食品：2月合并营业收入为1.98亿元 同比减少6.2%】南侨食品3月10日公告，公司2026年2月合并营业收入为1.98亿元，同比减少6.2%。 【南侨食品：2月合并营业收入为1.98亿元 同比减少6.2%】南侨食品3月10日公告，公司2026年2月合并营业收入为1.98亿元，同比减少6.2%。",
+      "full_text": "【南侨食品：2月合并营业收入为1.98亿元 同比减少6.2%】南侨食品3月10日公告，公司2026年2月合并营业收入为1.98亿元，同比减少6.2%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-475",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 9,
+      "url": "tushare://eastmoney/2026-03-10 16:56:29",
+      "publish_time": "2026-03-10T16:56:29",
+      "dossier_path": "reports/articles/2026-03-11/article_4781.json"
+    },
+    {
+      "article_id": 921,
+      "title": "正泰电源涨停 董事长回应“变压器订单排到2027年”",
+      "summary": "正泰电源涨停 董事长回应“变压器订单排到2027年” 【正泰电源涨停 董事长回应“变压器订单排到2027年”】3月11日，正泰电源封住10%涨停，报29.68元/股。日前，正泰集团董事长南存辉在接受上海证券报记者采访时，就变压器订单排到2027年，企业如何保障产能问题作出回应。南存辉表示，公司将一方面通过创新发展，扩大生产规模；另一方面则通过并购整合，盘活存量资产。他表示，特别是在当前算力爆发的背景下，企业要充 【正泰电源涨停 董事长回应“变压器订单排到2027年”】3月11日，正泰电源封住10%涨停，报29.68元/股。日前，正泰集团董事长南存辉在接受上海证券报记者采访时，就变压器订单排到2027年，企业如何保障产能问题作出回应。南存辉表示，公司将一方面通过创新发展，扩大生产规模；另一方面则通过并购整合，盘活存量资产。他表示，特别是在当前算力爆发的背景下，企业要充分利用技术创新，实现效率提升、能耗下降、成本下降的目标。",
+      "full_text": "【正泰电源涨停 董事长回应“变压器订单排到2027年”】3月11日，正泰电源封住10%涨停，报29.68元/股。日前，正泰集团董事长南存辉在接受上海证券报记者采访时，就变压器订单排到2027年，企业如何保障产能问题作出回应。南存辉表示，公司将一方面通过创新发展，扩大生产规模；另一方面则通过并购整合，盘活存量资产。他表示，特别是在当前算力爆发的背景下，企业要充分利用技术创新，实现效率提升、能耗下降、成本下降的目标。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-13",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 9,
+      "url": "tushare://eastmoney/2026-03-11 10:46:27",
+      "publish_time": "2026-03-11T10:46:27",
+      "dossier_path": "reports/articles/2026-03-11/article_921.json"
+    },
+    {
+      "article_id": 2336,
+      "title": "乌克兰总统泽连斯基表示，该国首席谈判代表乌梅罗夫正与军方官员",
+      "summary": "乌克兰总统泽连斯基表示，该国首席谈判代表乌梅罗夫正与军方官员 乌克兰总统泽连斯基表示，该国首席谈判代表乌梅罗夫正与军方官员一同前往中东，以协助应对无人机防御问题。 乌克兰总统泽连斯基表示，该国首席谈判代表乌梅罗夫正与军方官员一同前往中东，以协助应对无人机防御问题。",
+      "full_text": "乌克兰总统泽连斯基表示，该国首席谈判代表乌梅罗夫正与军方官员一同前往中东，以协助应对无人机防御问题。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-130",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 9,
+      "url": "tushare://sina/2026-03-11 01:56:58",
+      "publish_time": "2026-03-11T01:56:58",
+      "dossier_path": "reports/articles/2026-03-11/article_2336.json"
+    },
+    {
+      "article_id": 702,
+      "title": "日本5年期国债拍卖投标倍数为3.69，高于过去12个月均值3",
+      "summary": "日本5年期国债拍卖投标倍数为3.69，高于过去12个月均值3 日本5年期国债拍卖投标倍数为3.69，高于过去12个月均值3.44。 日本5年期国债拍卖投标倍数为3.69，高于过去12个月均值3.44。",
+      "full_text": "日本5年期国债拍卖投标倍数为3.69，高于过去12个月均值3.44。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-48",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 9,
+      "url": "tushare://wallstreetcn/2026-03-11 11:36:40",
+      "publish_time": "2026-03-11T11:36:40",
+      "dossier_path": "reports/articles/2026-03-11/article_702.json"
+    },
+    {
+      "article_id": 2388,
+      "title": "美国银行联席总裁迪恩·阿萨纳西娅表示，消费者仍以每年5%的速",
+      "summary": "美国银行联席总裁迪恩·阿萨纳西娅表示，消费者仍以每年5%的速 美国银行联席总裁迪恩·阿萨纳西娅表示，消费者仍以每年5%的速度进行消费。 美国银行联席总裁迪恩·阿萨纳西娅表示，消费者仍以每年5%的速度进行消费。",
+      "full_text": "美国银行联席总裁迪恩·阿萨纳西娅表示，消费者仍以每年5%的速度进行消费。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-98",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 9,
+      "url": "tushare://sina/2026-03-11 01:27:30",
+      "publish_time": "2026-03-11T01:27:30",
+      "dossier_path": "reports/articles/2026-03-11/article_2388.json"
+    },
+    {
+      "article_id": 4116,
+      "title": "港交所披露：贝莱德于 3 月 5 日将信义玻璃（6865.H",
+      "summary": "港交所披露：贝莱德于 3 月 5 日将信义玻璃（6865.H 港交所披露：贝莱德于 3 月 5 日将信义玻璃（6865.HK）H 股多头持仓比例从6.57%降至5.98%。 港交所披露：贝莱德于 3 月 5 日将信义玻璃（6865.HK）H 股多头持仓比例从6.57%降至5.98%。",
+      "full_text": "港交所披露：贝莱德于 3 月 5 日将信义玻璃（6865.HK）H 股多头持仓比例从6.57%降至5.98%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-316",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 9,
+      "url": "tushare://sina/2026-03-10 18:36:10",
+      "publish_time": "2026-03-10T18:36:10",
+      "dossier_path": "reports/articles/2026-03-11/article_4116.json"
+    },
+    {
+      "article_id": 1188,
+      "title": "液冷服务器概念走强 大元泵业涨停",
+      "summary": "液冷服务器概念走强 大元泵业涨停 【液冷服务器概念走强 大元泵业涨停】财联社3月11日电，液冷服务器概念走强，大元泵业涨停，飞龙股份、英维克、川润股份、依米康跟涨。消息面上，2026年GTC大会，是英伟达公司于3月16日至19日在美国加州圣何塞举办的AI大会，大会主题聚焦于人工智能与新一代AI基础设施。 【液冷服务器概念走强 大元泵业涨停】财联社3月11日电，液冷服务器概念走强，大元泵业涨停，飞龙股份、英维克、川润股份、依米康跟涨。消息面上，2026年GTC大会，是英伟达公司于3月16日至19日在美国加州圣何塞举办的AI大会，大会主题聚焦于人工智能与新一代AI基础设施。",
+      "full_text": "【液冷服务器概念走强 大元泵业涨停】财联社3月11日电，液冷服务器概念走强，大元泵业涨停，飞龙股份、英维克、川润股份、依米康跟涨。消息面上，2026年GTC大会，是英伟达公司于3月16日至19日在美国加州圣何塞举办的AI大会，大会主题聚焦于人工智能与新一代AI基础设施。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-41",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 9,
+      "url": "tushare://cls/2026-03-11 09:39:14",
+      "publish_time": "2026-03-11T09:39:14",
+      "dossier_path": "reports/articles/2026-03-11/article_1188.json"
+    },
+    {
+      "article_id": 3395,
+      "title": "蔚来CFO曲玉：2026年一季度整车毛利率预计可保持2025年四季度水平",
+      "summary": "蔚来CFO曲玉：2026年一季度整车毛利率预计可保持2025年四季度水平 3月10日，蔚来CFO曲玉在2025年四季度及全年财报电话会上表示，2026年一季度整车毛利率预计可保持2025年四季度水平。尽管受季节性和政策影响，但ES8存量订单和春节后的订单恢复情况不错，ES8交付量在一季度整体交付量中占比较高。 3月10日，蔚来CFO曲玉在2025年四季度及全年财报电话会上表示，2026年一季度整车毛利率预计可保持2025年四季度水平。尽管受季节性和政策影响，但ES8存量订单和春节后的订单恢复情况不错，ES8交付量在一季度整体交付量中占比较高。",
+      "full_text": "3月10日，蔚来CFO曲玉在2025年四季度及全年财报电话会上表示，2026年一季度整车毛利率预计可保持2025年四季度水平。尽管受季节性和政策影响，但ES8存量订单和春节后的订单恢复情况不错，ES8交付量在一季度整体交付量中占比较高。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-729",
+      "importance_score": 53.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 8,
+      "url": "tushare://wallstreetcn/2026-03-10 20:56:04",
+      "publish_time": "2026-03-10T20:56:04",
+      "dossier_path": "reports/articles/2026-03-11/article_3395.json"
+    },
+    {
+      "article_id": 365,
+      "title": "台交所加权股价指数收高4.1%，报34,114.19点。",
+      "summary": "台交所加权股价指数收高4.1%，报34,114.19点。 台交所加权股价指数收高4.1%，报34,114.19点。 台交所加权股价指数收高4.1%，报34,114.19点。",
+      "full_text": "台交所加权股价指数收高4.1%，报34,114.19点。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-172",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 8,
+      "url": "tushare://jinrongjie/2026-03-11 13:38:35",
+      "publish_time": "2026-03-11T13:38:35",
+      "dossier_path": "reports/articles/2026-03-11/article_365.json"
+    },
+    {
+      "article_id": 4244,
+      "title": "俄方称近期预防多起针对高官的暗杀行动",
+      "summary": "俄方称近期预防多起针对高官的暗杀行动 俄方称近期预防多起针对高官的暗杀行动|据央视新闻，当地时间10日获悉，俄罗斯联邦安全局局长博尔特尼科夫在接受采访时透露，俄方近期预防了一系列可能引发严重后果的恐怖袭击，包括针对高级别权力机关代表、武装力量指挥部成员和俄国民卫队指挥人员的谋杀。恐怖袭击的实施方式包括在客流量密集的交通工具上使用自制炸弹和枪支，以及炸毁公寓楼。据博尔特尼科夫介绍，2025年，该部 俄方称近期预防多起针对高官的暗杀行动|据央视新闻，当地时间10日获悉，俄罗斯联邦安全局局长博尔特尼科夫在接受采访时透露，俄方近期预防了一系列可能引发严重后果的恐怖袭击，包括针对高级别权力机关代表、武装力量指挥部成员和俄国民卫队指挥人员的谋杀。恐怖袭击的实施方式包括在客流量密集的交通工具上使用自制炸弹和枪支，以及炸毁公寓楼。据博尔特尼科夫介绍，2025年，该部门在其他安全和执法机构参与下，共预防423起具有恐怖主义性质的犯罪，其中包括308起恐怖袭击。",
+      "full_text": "俄方称近期预防多起针对高官的暗杀行动|据央视新闻，当地时间10日获悉，俄罗斯联邦安全局局长博尔特尼科夫在接受采访时透露，俄方近期预防了一系列可能引发严重后果的恐怖袭击，包括针对高级别权力机关代表、武装力量指挥部成员和俄国民卫队指挥人员的谋杀。恐怖袭击的实施方式包括在客流量密集的交通工具上使用自制炸弹和枪支，以及炸毁公寓楼。据博尔特尼科夫介绍，2025年，该部门在其他安全和执法机构参与下，共预防423起具有恐怖主义性质的犯罪，其中包括308起恐怖袭击。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-355",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 8,
+      "url": "tushare://yicai/2026-03-10 18:15:10",
+      "publish_time": "2026-03-10T18:15:10",
+      "dossier_path": "reports/articles/2026-03-11/article_4244.json"
+    },
+    {
+      "article_id": 3260,
+      "title": "现货黄金突破5220美元/盎司，日内涨1.64%。",
+      "summary": "现货黄金突破5220美元/盎司，日内涨1.64%。 现货黄金突破5220美元/盎司，日内涨1.64%。 现货黄金突破5220美元/盎司，日内涨1.64%。",
+      "full_text": "现货黄金突破5220美元/盎司，日内涨1.64%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-392",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 2.6666666666666665,
+      "cluster_size": 8,
+      "url": "tushare://sina/2026-03-10 21:22:23",
+      "publish_time": "2026-03-10T21:22:23",
+      "dossier_path": "reports/articles/2026-03-11/article_3260.json"
+    },
+    {
+      "article_id": 2011,
+      "title": "科威特军方：周二侦测到五架无人机。",
+      "summary": "科威特军方：周二侦测到五架无人机。 科威特军方：周二侦测到五架无人机。 科威特军方：周二侦测到五架无人机。",
+      "full_text": "科威特军方：周二侦测到五架无人机。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-429",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 7,
+      "url": "tushare://sina/2026-03-11 05:17:30",
+      "publish_time": "2026-03-11T05:17:30",
+      "dossier_path": "reports/articles/2026-03-11/article_2011.json"
+    },
+    {
+      "article_id": 3607,
+      "title": "江顺科技：公司无国内外数据中心液冷板产品销售，公司也未接触任何海外客户",
+      "summary": "江顺科技：公司无国内外数据中心液冷板产品销售，公司也未接触任何海外客户 江顺科技发布异动公告，公司股票连续三个交易日内（2026年3月6日、2026年3月9日、2026年3月10日）日收盘价格涨幅偏离值累计超过20%，根据《深圳证券交易所股票交易规则》相关规定，属于股票交易异常波动的情况。目前，公司无国内外数据中心液冷板产品销售，公司也未接触任何海外客户；目前，公司亦无数据中心液冷铝板产品。公司主营业务之一为铝型材挤压模具及配件 江顺科技发布异动公告，公司股票连续三个交易日内（2026年3月6日、2026年3月9日、2026年3月10日）日收盘价格涨幅偏离值累计超过20%，根据《深圳证券交易所股票交易规则》相关规定，属于股票交易异常波动的情况。目前，公司无国内外数据中心液冷板产品销售，公司也未接触任何海外客户；目前，公司亦无数据中心液冷铝板产品。公司主营业务之一为铝型材挤压模具及配件产品，其下游应用面向铝型材制造厂商，不直接用于航空航天领域，且间接应用于航空航天产品占比及金额极小。、公司3D打印业务尚处于投入期，暂未形成销售收入。",
+      "full_text": "江顺科技发布异动公告，公司股票连续三个交易日内（2026年3月6日、2026年3月9日、2026年3月10日）日收盘价格涨幅偏离值累计超过20%，根据《深圳证券交易所股票交易规则》相关规定，属于股票交易异常波动的情况。目前，公司无国内外数据中心液冷板产品销售，公司也未接触任何海外客户；目前，公司亦无数据中心液冷铝板产品。公司主营业务之一为铝型材挤压模具及配件产品，其下游应用面向铝型材制造厂商，不直接用于航空航天领域，且间接应用于航空航天产品占比及金额极小。、公司3D打印业务尚处于投入期，暂未形成销售收入。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-336",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 7,
+      "url": "tushare://jinrongjie/2026-03-10 20:12:43",
+      "publish_time": "2026-03-10T20:12:43",
+      "dossier_path": "reports/articles/2026-03-11/article_3607.json"
+    },
+    {
+      "article_id": 201,
+      "title": "【沙特港务局：新增马士基、赫伯罗特航线服务吉达港】沙特阿拉伯",
+      "summary": "【沙特港务局：新增马士基、赫伯罗特航线服务吉达港】沙特阿拉伯 【沙特港务局：新增马士基、赫伯罗特航线服务吉达港】沙特阿拉伯港务局（Mawani）近日宣布与航运巨头马士基和赫伯罗特合作，在吉达港新增两条海运航线，新增航线包括马士基AE19航线和赫伯罗特SE4航线，每条航线运力约1.7万标准箱（TEU），通过这些航线，吉达港将与九个主要区域及国际港口实现联通。 【沙特港务局：新增马士基、赫伯罗特航线服务吉达港】沙特阿拉伯港务局（Mawani）近日宣布与航运巨头马士基和赫伯罗特合作，在吉达港新增两条海运航线，新增航线包括马士基AE19航线和赫伯罗特SE4航线，每条航线运力约1.7万标准箱（TEU），通过这些航线，吉达港将与九个主要区域及国际港口实现联通。",
+      "full_text": "【沙特港务局：新增马士基、赫伯罗特航线服务吉达港】沙特阿拉伯港务局（Mawani）近日宣布与航运巨头马士基和赫伯罗特合作，在吉达港新增两条海运航线，新增航线包括马士基AE19航线和赫伯罗特SE4航线，每条航线运力约1.7万标准箱（TEU），通过这些航线，吉达港将与九个主要区域及国际港口实现联通。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-465",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 2.333333333333333,
+      "cluster_size": 7,
+      "url": "tushare://sina/2026-03-11 14:26:07",
+      "publish_time": "2026-03-11T14:26:07",
+      "dossier_path": "reports/articles/2026-03-11/article_201.json"
+    },
+    {
+      "article_id": 261,
+      "title": "【海南省市监局征集食品安全领域违法线索：针对幽灵外卖、肉制品",
+      "summary": "【海南省市监局征集食品安全领域违法线索：针对幽灵外卖、肉制品 【海南省市监局征集食品安全领域违法线索：针对幽灵外卖、肉制品及保健类食品】海南省市场监督管理局3月11日发布《关于征集肉及肉制品、网络餐饮食品、保健食品等违法线索的通告》（以下简称：《通告》，称将从通告发布之日起至今年12月底，向社会公开征集有关肉及肉制品、网络餐饮食品、保健类食品安全领域违法线索。并将对征集到的线索依法核实、严肃查处。《通告》称，此番公开征 【海南省市监局征集食品安全领域违法线索：针对幽灵外卖、肉制品及保健类食品】海南省市场监督管理局3月11日发布《关于征集肉及肉制品、网络餐饮食品、保健食品等违法线索的通告》（以下简称：《通告》，称将从通告发布之日起至今年12月底，向社会公开征集有关肉及肉制品、网络餐饮食品、保健类食品安全领域违法线索。并将对征集到的线索依法核实、严肃查处。《通告》称，此番公开征集的背景是为深入开展食品安全突出问题专项整治，着力解决肉及肉制品、网络餐饮食品、保健类食品安全领域群众反映强烈的突出问题，依法严厉打击违法行为，切实保障人民群众“舌尖上的安全”。",
+      "full_text": "【海南省市监局征集食品安全领域违法线索：针对幽灵外卖、肉制品及保健类食品】海南省市场监督管理局3月11日发布《关于征集肉及肉制品、网络餐饮食品、保健食品等违法线索的通告》（以下简称：《通告》，称将从通告发布之日起至今年12月底，向社会公开征集有关肉及肉制品、网络餐饮食品、保健类食品安全领域违法线索。并将对征集到的线索依法核实、严肃查处。《通告》称，此番公开征集的背景是为深入开展食品安全突出问题专项整治，着力解决肉及肉制品、网络餐饮食品、保健类食品安全领域群众反映强烈的突出问题，依法严厉打击违法行为，切实保障人民群众“舌尖上的安全”。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-113",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 7,
+      "url": "tushare://sina/2026-03-11 14:13:31",
+      "publish_time": "2026-03-11T14:13:31",
+      "dossier_path": "reports/articles/2026-03-11/article_261.json"
+    },
+    {
+      "article_id": 4507,
+      "title": "广东：重点布局GPU、FPGA、NPU等高端通用人工智能芯片及ASIC专用人工智能芯片的研发、设计和制造",
+      "summary": "广东：重点布局GPU、FPGA、NPU等高端通用人工智能芯片及ASIC专用人工智能芯片的研发、设计和制造 【广东：重点布局GPU、FPGA、NPU等高端通用人工智能芯片及ASIC专用人工智能芯片的研发、设计和制造】广东省人民政府办公厅印发《广东省加快培育发展新赛道引领现代化产业体系建设行动规划（2026—2035年）》。规划提出，人工智能芯片重点布局GPU、FPGA、NPU等高端通用人工智能芯片及ASIC专用人工智能芯片的研发、设计和制造，加快发展基于RISC- 【广东：重点布局GPU、FPGA、NPU等高端通用人工智能芯片及ASIC专用人工智能芯片的研发、设计和制造】广东省人民政府办公厅印发《广东省加快培育发展新赛道引领现代化产业体系建设行动规划（2026—2035年）》。规划提出，人工智能芯片重点布局GPU、FPGA、NPU等高端通用人工智能芯片及ASIC专用人工智能芯片的研发、设计和制造，加快发展基于RISC-V等精简指令集架构的人工智能芯片，积极探索高性能存算一体、类脑计算、光子计算、光电融合等人工智能芯片创新解决方案。",
+      "full_text": "【广东：重点布局GPU、FPGA、NPU等高端通用人工智能芯片及ASIC专用人工智能芯片的研发、设计和制造】广东省人民政府办公厅印发《广东省加快培育发展新赛道引领现代化产业体系建设行动规划（2026—2035年）》。规划提出，人工智能芯片重点布局GPU、FPGA、NPU等高端通用人工智能芯片及ASIC专用人工智能芯片的研发、设计和制造，加快发展基于RISC-V等精简指令集架构的人工智能芯片，积极探索高性能存算一体、类脑计算、光子计算、光电融合等人工智能芯片创新解决方案。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-199",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 7,
+      "url": "tushare://eastmoney/2026-03-10 17:38:15",
+      "publish_time": "2026-03-10T17:38:15",
+      "dossier_path": "reports/articles/2026-03-11/article_4507.json"
+    },
+    {
+      "article_id": 588,
+      "title": "老铺黄金：预计2025年度实现销售业绩（含税收入）约人民币3",
+      "summary": "老铺黄金：预计2025年度实现销售业绩（含税收入）约人民币3 老铺黄金：预计2025年度实现销售业绩（含税收入）约人民币310亿元至人民币320亿元，较2024年度增长约216%至227%；净利润约人民币48亿元至49亿元，较2024年度增长约226%至233%。 老铺黄金：预计2025年度实现销售业绩（含税收入）约人民币310亿元至人民币320亿元，较2024年度增长约216%至227%；净利润约人民币48亿元至49亿元，较2024年度增长约226%至233%。",
+      "full_text": "老铺黄金：预计2025年度实现销售业绩（含税收入）约人民币310亿元至人民币320亿元，较2024年度增长约216%至227%；净利润约人民币48亿元至49亿元，较2024年度增长约226%至233%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-259",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 2.333333333333333,
+      "cluster_size": 7,
+      "url": "tushare://wallstreetcn/2026-03-11 12:23:01",
+      "publish_time": "2026-03-11T12:23:01",
+      "dossier_path": "reports/articles/2026-03-11/article_588.json"
+    },
+    {
+      "article_id": 4329,
+      "title": "优刻得：股价异常波动 多项业务存在不确定性",
+      "summary": "优刻得：股价异常波动 多项业务存在不确定性 优刻得公告称，公司股票于2026年3月6日、3月9日和3月10日连续3个交易日内收盘价格涨幅偏离值累计超30%，属异常波动情形。经自查，公司生产经营正常，控股股东等不存在应披露未披露重大信息。公司搭载OpenClaw镜像的轻量云主机产品未形成规模化体系，业务收入占比极低，对业绩影响有限。此外，募投项目延期，2025年预计净亏损7668.32万元，提醒投资者注 优刻得公告称，公司股票于2026年3月6日、3月9日和3月10日连续3个交易日内收盘价格涨幅偏离值累计超30%，属异常波动情形。经自查，公司生产经营正常，控股股东等不存在应披露未披露重大信息。公司搭载OpenClaw镜像的轻量云主机产品未形成规模化体系，业务收入占比极低，对业绩影响有限。此外，募投项目延期，2025年预计净亏损7668.32万元，提醒投资者注意风险。",
+      "full_text": "优刻得公告称，公司股票于2026年3月6日、3月9日和3月10日连续3个交易日内收盘价格涨幅偏离值累计超30%，属异常波动情形。经自查，公司生产经营正常，控股股东等不存在应披露未披露重大信息。公司搭载OpenClaw镜像的轻量云主机产品未形成规模化体系，业务收入占比极低，对业绩影响有限。此外，募投项目延期，2025年预计净亏损7668.32万元，提醒投资者注意风险。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-914",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 7,
+      "url": "tushare://jinrongjie/2026-03-10 18:03:02",
+      "publish_time": "2026-03-10T18:03:02",
+      "dossier_path": "reports/articles/2026-03-11/article_4329.json"
+    },
+    {
+      "article_id": 1019,
+      "title": "Meta收购OpenClaw专属社交网络Moltbook",
+      "summary": "Meta收购OpenClaw专属社交网络Moltbook 【Meta收购OpenClaw专属社交网络Moltbook】OpenClaw专属社交网络Moltbook被Meta正式收购。据海外媒体3月10日报道，上述交易完成后，Moltbook将并入Meta超级智能实验室（Meta Superintelligence Labs，MSL），其创始人Matt Schlicht与Ben Parr也将加入该实验室团队。Meta 【Meta收购OpenClaw专属社交网络Moltbook】OpenClaw专属社交网络Moltbook被Meta正式收购。据海外媒体3月10日报道，上述交易完成后，Moltbook将并入Meta超级智能实验室（Meta Superintelligence Labs，MSL），其创始人Matt Schlicht与Ben Parr也将加入该实验室团队。Meta方面表示，Moltbook团队的加入将为AI智能体服务个人与企业开辟全新路径，为快速发展的AI智能体领域带来新突破。",
+      "full_text": "【Meta收购OpenClaw专属社交网络Moltbook】OpenClaw专属社交网络Moltbook被Meta正式收购。据海外媒体3月10日报道，上述交易完成后，Moltbook将并入Meta超级智能实验室（Meta Superintelligence Labs，MSL），其创始人Matt Schlicht与Ben Parr也将加入该实验室团队。Meta方面表示，Moltbook团队的加入将为AI智能体服务个人与企业开辟全新路径，为快速发展的AI智能体领域带来新突破。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-607",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 2.333333333333333,
+      "cluster_size": 7,
+      "url": "tushare://eastmoney/2026-03-11 10:20:47",
+      "publish_time": "2026-03-11T10:20:47",
+      "dossier_path": "reports/articles/2026-03-11/article_1019.json"
+    },
+    {
+      "article_id": 2521,
+      "title": "【总台记者专访伊朗外交部发言人】当地时间3月10日下午，总台",
+      "summary": "【总台记者专访伊朗外交部发言人】当地时间3月10日下午，总台 【总台记者专访伊朗外交部发言人】当地时间3月10日下午，总台驻伊朗记者接到伊朗外交部临时通知，一个小时后伊朗外交部发言人巴加埃接受总台专访。据记者了解，自战争爆发以来，出于安全考虑，伊朗对此类采访和拍摄活动都是采用临时通知的方式。 巴加埃在接受总台专访时表示，伊朗不会再相信美国的任何承诺#，目前伊朗的主要精力集中在维护国家主权和领土安全方面。 巴加埃还重申， 【总台记者专访伊朗外交部发言人】当地时间3月10日下午，总台驻伊朗记者接到伊朗外交部临时通知，一个小时后伊朗外交部发言人巴加埃接受总台专访。据记者了解，自战争爆发以来，出于安全考虑，伊朗对此类采访和拍摄活动都是采用临时通知的方式。 巴加埃在接受总台专访时表示，伊朗不会再相信美国的任何承诺#，目前伊朗的主要精力集中在维护国家主权和领土安全方面。 巴加埃还重申，伊朗的反击目标主要是以色列以及美国在地区内的军事基地，伊朗无意与地区国家为敌。（CCTV国际时讯）",
+      "full_text": "【总台记者专访伊朗外交部发言人】当地时间3月10日下午，总台驻伊朗记者接到伊朗外交部临时通知，一个小时后伊朗外交部发言人巴加埃接受总台专访。据记者了解，自战争爆发以来，出于安全考虑，伊朗对此类采访和拍摄活动都是采用临时通知的方式。 巴加埃在接受总台专访时表示，伊朗不会再相信美国的任何承诺#，目前伊朗的主要精力集中在维护国家主权和领土安全方面。 巴加埃还重申，伊朗的反击目标主要是以色列以及美国在地区内的军事基地，伊朗无意与地区国家为敌。（CCTV国际时讯）",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-6",
+      "importance_score": 61.0,
+      "sentiment_value": -0.3333333333333333,
+      "sentiment_score": -2.0,
+      "cluster_size": 6,
+      "url": "tushare://sina/2026-03-11 00:47:57",
+      "publish_time": "2026-03-11T00:47:57",
+      "dossier_path": "reports/articles/2026-03-11/article_2521.json"
+    },
+    {
+      "article_id": 2827,
+      "title": "丹麦宣布关闭驻伊朗大使馆并撤离工作人员",
+      "summary": "丹麦宣布关闭驻伊朗大使馆并撤离工作人员 3月10日，丹麦外交大臣拉斯穆森宣布，丹麦已决定暂时关闭其驻伊朗首都德黑兰的大使馆。他表示，“安全形势过于紧张，我们无法继续开放大使馆。”目前丹麦驻伊朗大使馆关闭，大使馆工作人员已离开伊朗。（央视） 3月10日，丹麦外交大臣拉斯穆森宣布，丹麦已决定暂时关闭其驻伊朗首都德黑兰的大使馆。他表示，“安全形势过于紧张，我们无法继续开放大使馆。”目前丹麦驻伊朗大使馆关闭，大使馆工作人员已离开伊朗。（央视）",
+      "full_text": "3月10日，丹麦外交大臣拉斯穆森宣布，丹麦已决定暂时关闭其驻伊朗首都德黑兰的大使馆。他表示，“安全形势过于紧张，我们无法继续开放大使馆。”目前丹麦驻伊朗大使馆关闭，大使馆工作人员已离开伊朗。（央视）",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-68",
+      "importance_score": 53.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://wallstreetcn/2026-03-10 23:10:55",
+      "publish_time": "2026-03-10T23:10:55",
+      "dossier_path": "reports/articles/2026-03-11/article_2827.json"
+    },
+    {
+      "article_id": 1300,
+      "title": "港股AI应用股走强 腾讯控股涨超4%",
+      "summary": "港股AI应用股走强 腾讯控股涨超4% 【港股AI应用股走强 腾讯控股涨超4%】截至发稿，腾讯控股(00700.HK)涨4.43%、微盟集团(02013.HK)涨3.83%、金山云(03896.HK)涨2.72%。消息方面，3月9日，腾讯、字节跳动、蚂蚁旗下支付宝官宣了5项OpenClaw相关服务，国家超算互联网宣布其OpenClaw服务已打通飞书、企业微信。 【港股AI应用股走强 腾讯控股涨超4%】截至发稿，腾讯控股(00700.HK)涨4.43%、微盟集团(02013.HK)涨3.83%、金山云(03896.HK)涨2.72%。消息方面，3月9日，腾讯、字节跳动、蚂蚁旗下支付宝官宣了5项OpenClaw相关服务，国家超算互联网宣布其OpenClaw服务已打通飞书、企业微信。",
+      "full_text": "【港股AI应用股走强 腾讯控股涨超4%】截至发稿，腾讯控股(00700.HK)涨4.43%、微盟集团(02013.HK)涨3.83%、金山云(03896.HK)涨2.72%。消息方面，3月9日，腾讯、字节跳动、蚂蚁旗下支付宝官宣了5项OpenClaw相关服务，国家超算互联网宣布其OpenClaw服务已打通飞书、企业微信。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-131",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://eastmoney/2026-03-11 09:24:30",
+      "publish_time": "2026-03-11T09:24:30",
+      "dossier_path": "reports/articles/2026-03-11/article_1300.json"
+    },
+    {
+      "article_id": 3197,
+      "title": "财联社3月10日电，美股存储概念股盘初集体上涨，西部数据涨超",
+      "summary": "财联社3月10日电，美股存储概念股盘初集体上涨，西部数据涨超 财联社3月10日电，美股存储概念股盘初集体上涨，西部数据涨超4%，闪迪、美光科技涨超3%，希捷科技涨超2%。 财联社3月10日电，美股存储概念股盘初集体上涨，西部数据涨超4%，闪迪、美光科技涨超3%，希捷科技涨超2%。",
+      "full_text": "财联社3月10日电，美股存储概念股盘初集体上涨，西部数据涨超4%，闪迪、美光科技涨超3%，希捷科技涨超2%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-99",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 2.0,
+      "cluster_size": 6,
+      "url": "tushare://cls/2026-03-10 21:37:27",
+      "publish_time": "2026-03-10T21:37:27",
+      "dossier_path": "reports/articles/2026-03-11/article_3197.json"
+    },
+    {
+      "article_id": 4294,
+      "title": "长春高新：子公司GenSci128片获得FDA孤儿药资格认定",
+      "summary": "长春高新：子公司GenSci128片获得FDA孤儿药资格认定 长春高新公告，子公司金赛药业收到美国食品药品监督管理局（FDA）通知，授予GenSci128片孤儿药资格认定（ODD），用于胰腺癌的治疗。GenSci128片属治疗用化药1类新药，是针对TP53 Y220C突变的选择性重激活剂，拟用于治疗携带TP53 Y220C突变的局部晚期或转移性实体瘤，涵盖胰腺癌、卵巢癌、乳腺癌、结直肠癌等。TP53基因突变导致p53蛋 长春高新公告，子公司金赛药业收到美国食品药品监督管理局（FDA）通知，授予GenSci128片孤儿药资格认定（ODD），用于胰腺癌的治疗。GenSci128片属治疗用化药1类新药，是针对TP53 Y220C突变的选择性重激活剂，拟用于治疗携带TP53 Y220C突变的局部晚期或转移性实体瘤，涵盖胰腺癌、卵巢癌、乳腺癌、结直肠癌等。TP53基因突变导致p53蛋白失活，是肿瘤发生的关键步骤，其中，TP53 Y220C突变约占TP53突变的1.8%。临床上尚无获批的靶向TP53 Y220C突变的治疗手段。",
+      "full_text": "长春高新公告，子公司金赛药业收到美国食品药品监督管理局（FDA）通知，授予GenSci128片孤儿药资格认定（ODD），用于胰腺癌的治疗。GenSci128片属治疗用化药1类新药，是针对TP53 Y220C突变的选择性重激活剂，拟用于治疗携带TP53 Y220C突变的局部晚期或转移性实体瘤，涵盖胰腺癌、卵巢癌、乳腺癌、结直肠癌等。TP53基因突变导致p53蛋白失活，是肿瘤发生的关键步骤，其中，TP53 Y220C突变约占TP53突变的1.8%。临床上尚无获批的靶向TP53 Y220C突变的治疗手段。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-9",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://jinrongjie/2026-03-10 18:07:43",
+      "publish_time": "2026-03-10T18:07:43",
+      "dossier_path": "reports/articles/2026-03-11/article_4294.json"
+    },
+    {
+      "article_id": 2093,
+      "title": "特朗普：美国将摧毁任何试图在霍尔木兹海峡布雷的船只。",
+      "summary": "特朗普：美国将摧毁任何试图在霍尔木兹海峡布雷的船只。 特朗普：美国将摧毁任何试图在霍尔木兹海峡布雷的船只。 特朗普：美国将摧毁任何试图在霍尔木兹海峡布雷的船只。",
+      "full_text": "特朗普：美国将摧毁任何试图在霍尔木兹海峡布雷的船只。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-720",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://sina/2026-03-11 04:10:06",
+      "publish_time": "2026-03-11T04:10:06",
+      "dossier_path": "reports/articles/2026-03-11/article_2093.json"
+    },
+    {
+      "article_id": 4053,
+      "title": "长龄液压：核芯破浪要约收购12%公司股份 公司股票将于2026年3月11日开市起复牌",
+      "summary": "长龄液压：核芯破浪要约收购12%公司股份 公司股票将于2026年3月11日开市起复牌 长龄液压公告，公司股票将于2026年3月11日开市起复牌。本次要约收购期限内，预受要约的股东账户总数为3户，预受要约股份总数为1729.05万股，占上市公司股份总数的12.00007%。收购人核芯破浪将按照《江苏长龄液压股份有限公司要约收购报告书》的约定，按照同等比例收购已预受要约的股份。本次要约收购完成后，核芯破浪及其一致行动人共计持有长龄液压6050.2 长龄液压公告，公司股票将于2026年3月11日开市起复牌。本次要约收购期限内，预受要约的股东账户总数为3户，预受要约股份总数为1729.05万股，占上市公司股份总数的12.00007%。收购人核芯破浪将按照《江苏长龄液压股份有限公司要约收购报告书》的约定，按照同等比例收购已预受要约的股份。本次要约收购完成后，核芯破浪及其一致行动人共计持有长龄液压6050.22万股股份，占上市公司总股本的41.99%。",
+      "full_text": "长龄液压公告，公司股票将于2026年3月11日开市起复牌。本次要约收购期限内，预受要约的股东账户总数为3户，预受要约股份总数为1729.05万股，占上市公司股份总数的12.00007%。收购人核芯破浪将按照《江苏长龄液压股份有限公司要约收购报告书》的约定，按照同等比例收购已预受要约的股份。本次要约收购完成后，核芯破浪及其一致行动人共计持有长龄液压6050.22万股股份，占上市公司总股本的41.99%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-684",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://jinrongjie/2026-03-10 18:45:15",
+      "publish_time": "2026-03-10T18:45:15",
+      "dossier_path": "reports/articles/2026-03-11/article_4053.json"
+    },
+    {
+      "article_id": 3541,
+      "title": "美国联合参谋长联席会议主席丹·凯恩：大多数伊朗地对空导弹并非",
+      "summary": "美国联合参谋长联席会议主席丹·凯恩：大多数伊朗地对空导弹并非 美国联合参谋长联席会议主席丹·凯恩：大多数伊朗地对空导弹并非关键因素。 美国联合参谋长联席会议主席丹·凯恩：大多数伊朗地对空导弹并非关键因素。",
+      "full_text": "美国联合参谋长联席会议主席丹·凯恩：大多数伊朗地对空导弹并非关键因素。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-357",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://sina/2026-03-10 20:26:09",
+      "publish_time": "2026-03-10T20:26:09",
+      "dossier_path": "reports/articles/2026-03-11/article_3541.json"
+    },
+    {
+      "article_id": 4247,
+      "title": "欧盟委员会主席冯·德·莱恩：资金将来自我们的碳排放交易体系。",
+      "summary": "欧盟委员会主席冯·德·莱恩：资金将来自我们的碳排放交易体系。 欧盟委员会主席冯·德·莱恩：资金将来自我们的碳排放交易体系。 欧盟委员会主席冯·德·莱恩：资金将来自我们的碳排放交易体系。",
+      "full_text": "欧盟委员会主席冯·德·莱恩：资金将来自我们的碳排放交易体系。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-545",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://sina/2026-03-10 18:14:18",
+      "publish_time": "2026-03-10T18:14:18",
+      "dossier_path": "reports/articles/2026-03-11/article_4247.json"
+    },
+    {
+      "article_id": 3305,
+      "title": "港湾数字(00913.HK)发盈喜 预期年度净溢利约1.35亿港元至1.65亿港元 同比扭亏为盈",
+      "summary": "港湾数字(00913.HK)发盈喜 预期年度净溢利约1.35亿港元至1.65亿港元 同比扭亏为盈 港湾数字(00913.HK)发布公告，根据本集团截至2025年12月31日止年度之未经审核管理账目及董事会目前可获得的资料而作出的初步评估，比对截至2024年12月31日止年度所录得的经审核综合净亏损，预期本集团于截至2025年12月31日止年度录得未经审核综合净溢利。 港湾数字(00913.HK)发布公告，根据本集团截至2025年12月31日止年度之未经审核管理账目及董事会目前可获得的资料而作出的初步评估，比对截至2024年12月31日止年度所录得的经审核综合净亏损，预期本集团于截至2025年12月31日止年度录得未经审核综合净溢利。",
+      "full_text": "港湾数字(00913.HK)发布公告，根据本集团截至2025年12月31日止年度之未经审核管理账目及董事会目前可获得的资料而作出的初步评估，比对截至2024年12月31日止年度所录得的经审核综合净亏损，预期本集团于截至2025年12月31日止年度录得未经审核综合净溢利。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-178",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://jinrongjie/2026-03-10 21:10:06",
+      "publish_time": "2026-03-10T21:10:06",
+      "dossier_path": "reports/articles/2026-03-11/article_3305.json"
+    },
+    {
+      "article_id": 1765,
+      "title": "WTI原油短线下挫日内转跌，此前涨超2%。",
+      "summary": "WTI原油短线下挫日内转跌，此前涨超2%。 WTI原油短线下挫日内转跌，此前涨超2%。 WTI原油短线下挫日内转跌，此前涨超2%。",
+      "full_text": "WTI原油短线下挫日内转跌，此前涨超2%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-303",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://jinrongjie/2026-03-11 07:31:11",
+      "publish_time": "2026-03-11T07:31:11",
+      "dossier_path": "reports/articles/2026-03-11/article_1765.json"
+    },
+    {
+      "article_id": 2907,
+      "title": "国家发展改革委外资司与地中海航运公司、马士基集团进行工作会谈",
+      "summary": "国家发展改革委外资司与地中海航运公司、马士基集团进行工作会谈 【国家发展改革委外资司与地中海航运公司、马士基集团进行工作会谈】财联社3月10日电，近日，国家发展改革委外资司主要负责同志先后与地中海航运公司、马士基集团有关负责人进行工作会谈。 【国家发展改革委外资司与地中海航运公司、马士基集团进行工作会谈】财联社3月10日电，近日，国家发展改革委外资司主要负责同志先后与地中海航运公司、马士基集团有关负责人进行工作会谈。",
+      "full_text": "【国家发展改革委外资司与地中海航运公司、马士基集团进行工作会谈】财联社3月10日电，近日，国家发展改革委外资司主要负责同志先后与地中海航运公司、马士基集团有关负责人进行工作会谈。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-85",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://cls/2026-03-10 22:44:22",
+      "publish_time": "2026-03-10T22:44:22",
+      "dossier_path": "reports/articles/2026-03-11/article_2907.json"
+    },
+    {
+      "article_id": 1968,
+      "title": "甲骨文美股盘后涨幅扩大至10%，该公司正在举行分析师电话会议",
+      "summary": "甲骨文美股盘后涨幅扩大至10%，该公司正在举行分析师电话会议 甲骨文美股盘后涨幅扩大至10%，该公司正在举行分析师电话会议。 甲骨文美股盘后涨幅扩大至10%，该公司正在举行分析师电话会议。",
+      "full_text": "甲骨文美股盘后涨幅扩大至10%，该公司正在举行分析师电话会议。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-349",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://sina/2026-03-11 05:35:10",
+      "publish_time": "2026-03-11T05:35:10",
+      "dossier_path": "reports/articles/2026-03-11/article_1968.json"
+    },
+    {
+      "article_id": 4687,
+      "title": "今日全社会跨区域人员流动量预计17425万人次",
+      "summary": "今日全社会跨区域人员流动量预计17425万人次 今日全社会跨区域人员流动量预计17425万人次|据央视新闻，从交通运输部获悉，3月10日（春运第37天，农历正月廿二），预计全社会跨区域人员流动量17425万人次，环比下降3.5%，比2025年同期持平。 今日全社会跨区域人员流动量预计17425万人次|据央视新闻，从交通运输部获悉，3月10日（春运第37天，农历正月廿二），预计全社会跨区域人员流动量17425万人次，环比下降3.5%，比2025年同期持平。",
+      "full_text": "今日全社会跨区域人员流动量预计17425万人次|据央视新闻，从交通运输部获悉，3月10日（春运第37天，农历正月廿二），预计全社会跨区域人员流动量17425万人次，环比下降3.5%，比2025年同期持平。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-373",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://yicai/2026-03-10 17:09:16",
+      "publish_time": "2026-03-10T17:09:16",
+      "dossier_path": "reports/articles/2026-03-11/article_4687.json"
+    },
+    {
+      "article_id": 4965,
+      "title": "成功预言“油价冲击100”后 高盛火速更新霍尔木兹危机交易手册",
+      "summary": "成功预言“油价冲击100”后 高盛火速更新霍尔木兹危机交易手册 【成功预言“油价冲击100”后 高盛火速更新霍尔木兹危机交易手册】上周成功预言油价本周冲击100美元的高盛全球商品研究联席主管兼首席石油策略师达恩·斯特鲁伊文（Daan Struyven），北京时间周二午前发布最新报告，给出最新的“霍尔木兹危机交易手册”。 【成功预言“油价冲击100”后 高盛火速更新霍尔木兹危机交易手册】上周成功预言油价本周冲击100美元的高盛全球商品研究联席主管兼首席石油策略师达恩·斯特鲁伊文（Daan Struyven），北京时间周二午前发布最新报告，给出最新的“霍尔木兹危机交易手册”。",
+      "full_text": "【成功预言“油价冲击100”后 高盛火速更新霍尔木兹危机交易手册】上周成功预言油价本周冲击100美元的高盛全球商品研究联席主管兼首席石油策略师达恩·斯特鲁伊文（Daan Struyven），北京时间周二午前发布最新报告，给出最新的“霍尔木兹危机交易手册”。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-129",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 6,
+      "url": "tushare://eastmoney/2026-03-10 16:25:43",
+      "publish_time": "2026-03-10T16:25:43",
+      "dossier_path": "reports/articles/2026-03-11/article_4965.json"
+    },
+    {
+      "article_id": 4285,
+      "title": "欧洲央行官员科赫尔：如果战争持续更长时间，经济增长可能会削减",
+      "summary": "欧洲央行官员科赫尔：如果战争持续更长时间，经济增长可能会削减 欧洲央行官员科赫尔：如果战争持续更长时间，经济增长可能会削减0.5个百分点，通胀率可能会上升1个百分点。 欧洲央行官员科赫尔：如果战争持续更长时间，经济增长可能会削减0.5个百分点，通胀率可能会上升1个百分点。",
+      "full_text": "欧洲央行官员科赫尔：如果战争持续更长时间，经济增长可能会削减0.5个百分点，通胀率可能会上升1个百分点。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-1174",
+      "importance_score": 61.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-10 18:08:18",
+      "publish_time": "2026-03-10T18:08:18",
+      "dossier_path": "reports/articles/2026-03-11/article_4285.json"
+    },
+    {
+      "article_id": 224,
+      "title": "盈科律所相关人士回应“创始人暴雷”传闻：不信谣，不传谣",
+      "summary": "盈科律所相关人士回应“创始人暴雷”传闻：不信谣，不传谣 近期，小红书出现热帖，指向盈科律师事务所创始人因融资担保暴雷。北京盈科律师事务所法律咨询相关人士对记者回应称：“我们作为员工没听到这个（传闻），昨天我们还看到梅总在开会，不信谣不传谣，盈科和之前一样经营正常，所里也没有发任何的通知。”（21世纪经济报道） 近期，小红书出现热帖，指向盈科律师事务所创始人因融资担保暴雷。北京盈科律师事务所法律咨询相关人士对记者回应称：“我们作为员工没听到这个（传闻），昨天我们还看到梅总在开会，不信谣不传谣，盈科和之前一样经营正常，所里也没有发任何的通知。”（21世纪经济报道）",
+      "full_text": "近期，小红书出现热帖，指向盈科律师事务所创始人因融资担保暴雷。北京盈科律师事务所法律咨询相关人士对记者回应称：“我们作为员工没听到这个（传闻），昨天我们还看到梅总在开会，不信谣不传谣，盈科和之前一样经营正常，所里也没有发任何的通知。”（21世纪经济报道）",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-767",
+      "importance_score": 53.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://wallstreetcn/2026-03-11 14:22:58",
+      "publish_time": "2026-03-11T14:22:58",
+      "dossier_path": "reports/articles/2026-03-11/article_224.json"
+    },
+    {
+      "article_id": 1454,
+      "title": "中信证券：预计今年一季度出口增速能达17%左右",
+      "summary": "中信证券：预计今年一季度出口增速能达17%左右 中信证券研报称，今年前两月出口增速显著高于预期和前值，主要受对非美出口呈现较强韧性、出口退税政策调整带来“抢出口”窗口期以及去年同期低基数因素影响。产品结构上，半导体产业链、汽车产业链对出口的拉动作用较大，劳动密集型产品对总体出口贡献由负转正。今年前两月进口增速同样大幅超预期，主要原因为半导体行业景气修复带动相关产业链进口需求增加，大宗品类中多数进口数量增速 中信证券研报称，今年前两月出口增速显著高于预期和前值，主要受对非美出口呈现较强韧性、出口退税政策调整带来“抢出口”窗口期以及去年同期低基数因素影响。产品结构上，半导体产业链、汽车产业链对出口的拉动作用较大，劳动密集型产品对总体出口贡献由负转正。今年前两月进口增速同样大幅超预期，主要原因为半导体行业景气修复带动相关产业链进口需求增加，大宗品类中多数进口数量增速下降。美国最高法院裁决特朗普IEEPA关税非法缓解外部关税压力，叠加对非美出口保持韧性的背景，中信证券判断2026年中国出口仍会有亮眼表现，中性情境下，预计今年一季度出口增速能达到17%左右。",
+      "full_text": "中信证券研报称，今年前两月出口增速显著高于预期和前值，主要受对非美出口呈现较强韧性、出口退税政策调整带来“抢出口”窗口期以及去年同期低基数因素影响。产品结构上，半导体产业链、汽车产业链对出口的拉动作用较大，劳动密集型产品对总体出口贡献由负转正。今年前两月进口增速同样大幅超预期，主要原因为半导体行业景气修复带动相关产业链进口需求增加，大宗品类中多数进口数量增速下降。美国最高法院裁决特朗普IEEPA关税非法缓解外部关税压力，叠加对非美出口保持韧性的背景，中信证券判断2026年中国出口仍会有亮眼表现，中性情境下，预计今年一季度出口增速能达到17%左右。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-36",
+      "importance_score": 53.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://jinrongjie/2026-03-11 08:51:43",
+      "publish_time": "2026-03-11T08:51:43",
+      "dossier_path": "reports/articles/2026-03-11/article_1454.json"
+    },
+    {
+      "article_id": 5128,
+      "title": "欧股集体高开",
+      "summary": "欧股集体高开 欧股集体高开|德国DAX指数涨超2%，法国CAC40指数涨1.89%，英国富时100指数涨1%。 欧股集体高开|德国DAX指数涨超2%，法国CAC40指数涨1.89%，英国富时100指数涨1%。",
+      "full_text": "欧股集体高开|德国DAX指数涨超2%，法国CAC40指数涨1.89%，英国富时100指数涨1%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-398",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://yicai/2026-03-10 16:04:22",
+      "publish_time": "2026-03-10T16:04:22",
+      "dossier_path": "reports/articles/2026-03-11/article_5128.json"
+    },
+    {
+      "article_id": 2679,
+      "title": "惠誉评美国化工生产商：油价高企通过对终端市场造成通胀压力，给",
+      "summary": "惠誉评美国化工生产商：油价高企通过对终端市场造成通胀压力，给 惠誉评美国化工生产商：油价高企通过对终端市场造成通胀压力，给化工产品需求带来挑战。 惠誉评美国化工生产商：油价高企通过对终端市场造成通胀压力，给化工产品需求带来挑战。",
+      "full_text": "惠誉评美国化工生产商：油价高企通过对终端市场造成通胀压力，给化工产品需求带来挑战。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-3",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-10 23:57:38",
+      "publish_time": "2026-03-10T23:57:38",
+      "dossier_path": "reports/articles/2026-03-11/article_2679.json"
+    },
+    {
+      "article_id": 2217,
+      "title": "德国政府发言人：他们认为能源价格是一个紧迫的问题，即将召开的",
+      "summary": "德国政府发言人：他们认为能源价格是一个紧迫的问题，即将召开的 德国政府发言人：他们认为能源价格是一个紧迫的问题，即将召开的欧洲理事会必须就此做出决定。 德国政府发言人：他们认为能源价格是一个紧迫的问题，即将召开的欧洲理事会必须就此做出决定。",
+      "full_text": "德国政府发言人：他们认为能源价格是一个紧迫的问题，即将召开的欧洲理事会必须就此做出决定。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-442",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-11 02:49:14",
+      "publish_time": "2026-03-11T02:49:14",
+      "dossier_path": "reports/articles/2026-03-11/article_2217.json"
+    },
+    {
+      "article_id": 250,
+      "title": "中汽协：2月新能源汽车产销分别完成69.4万辆和76.5万辆，同比分别下降21.8%和14.2%",
+      "summary": "中汽协：2月新能源汽车产销分别完成69.4万辆和76.5万辆，同比分别下降21.8%和14.2% 中汽协数据显示，2月，新能源汽车产销分别完成69.4万辆和76.5万辆，同比分别下降21.8%和14.2%，新能源汽车新车销量达到汽车新车总销量的42.4%。 中汽协数据显示，2月，新能源汽车产销分别完成69.4万辆和76.5万辆，同比分别下降21.8%和14.2%，新能源汽车新车销量达到汽车新车总销量的42.4%。",
+      "full_text": "中汽协数据显示，2月，新能源汽车产销分别完成69.4万辆和76.5万辆，同比分别下降21.8%和14.2%，新能源汽车新车销量达到汽车新车总销量的42.4%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-999",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://wallstreetcn/2026-03-11 14:16:28",
+      "publish_time": "2026-03-11T14:16:28",
+      "dossier_path": "reports/articles/2026-03-11/article_250.json"
+    },
+    {
+      "article_id": 311,
+      "title": "风电概念午后活跃 明阳电气涨超13%",
+      "summary": "风电概念午后活跃 明阳电气涨超13% 【风电概念午后活跃 明阳电气涨超13%】财联社3月11日电，风电概念午后活跃，明阳电气涨超13%，新强联、中环海陆、大金重工、泰胜风能、运达股份、金风科技跟涨。消息面上，《2025年全球风电整机制造商市场份额》显示，中国风机制造商首次包揽全球风电整机制造商排名前六。 【风电概念午后活跃 明阳电气涨超13%】财联社3月11日电，风电概念午后活跃，明阳电气涨超13%，新强联、中环海陆、大金重工、泰胜风能、运达股份、金风科技跟涨。消息面上，《2025年全球风电整机制造商市场份额》显示，中国风机制造商首次包揽全球风电整机制造商排名前六。",
+      "full_text": "【风电概念午后活跃 明阳电气涨超13%】财联社3月11日电，风电概念午后活跃，明阳电气涨超13%，新强联、中环海陆、大金重工、泰胜风能、运达股份、金风科技跟涨。消息面上，《2025年全球风电整机制造商市场份额》显示，中国风机制造商首次包揽全球风电整机制造商排名前六。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-8",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://cls/2026-03-11 14:03:54",
+      "publish_time": "2026-03-11T14:03:54",
+      "dossier_path": "reports/articles/2026-03-11/article_311.json"
+    },
+    {
+      "article_id": 370,
+      "title": "集运指数（欧线）主力合约日内涨超9%",
+      "summary": "集运指数（欧线）主力合约日内涨超9% 集运指数（欧线）主力合约日内涨超9%|集运指数（欧线）主力合约日内涨超9%，现报2027.3点。 集运指数（欧线）主力合约日内涨超9%|集运指数（欧线）主力合约日内涨超9%，现报2027.3点。",
+      "full_text": "集运指数（欧线）主力合约日内涨超9%|集运指数（欧线）主力合约日内涨超9%，现报2027.3点。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-201",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://yicai/2026-03-11 13:37:35",
+      "publish_time": "2026-03-11T13:37:35",
+      "dossier_path": "reports/articles/2026-03-11/article_370.json"
+    },
+    {
+      "article_id": 724,
+      "title": "巴基斯坦称燃料供应“稳定至良好”。",
+      "summary": "巴基斯坦称燃料供应“稳定至良好”。 巴基斯坦称燃料供应“稳定至良好”。 巴基斯坦称燃料供应“稳定至良好”。",
+      "full_text": "巴基斯坦称燃料供应“稳定至良好”。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-257",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-11 11:32:47",
+      "publish_time": "2026-03-11T11:32:47",
+      "dossier_path": "reports/articles/2026-03-11/article_724.json"
+    },
+    {
+      "article_id": 3145,
+      "title": "诺和诺德确认收到FDA警告信",
+      "summary": "诺和诺德确认收到FDA警告信 诺和诺德确认于3月5日收到警告信，涉及2025年初在新泽西州普兰斯堡工厂进行的上市后不良药物事件检查。诺和诺德表示，已经采取并将继续采取措施应对监管机构的意见，预计此次事件不会影响生产或业绩指引。 诺和诺德确认于3月5日收到警告信，涉及2025年初在新泽西州普兰斯堡工厂进行的上市后不良药物事件检查。诺和诺德表示，已经采取并将继续采取措施应对监管机构的意见，预计此次事件不会影响生产或业绩指引。",
+      "full_text": "诺和诺德确认于3月5日收到警告信，涉及2025年初在新泽西州普兰斯堡工厂进行的上市后不良药物事件检查。诺和诺德表示，已经采取并将继续采取措施应对监管机构的意见，预计此次事件不会影响生产或业绩指引。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-243",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://wallstreetcn/2026-03-10 21:44:35",
+      "publish_time": "2026-03-10T21:44:35",
+      "dossier_path": "reports/articles/2026-03-11/article_3145.json"
+    },
+    {
+      "article_id": 3388,
+      "title": "一项由谷歌和特斯拉等公司组成的新联盟将通过利用电网闲置容量来",
+      "summary": "一项由谷歌和特斯拉等公司组成的新联盟将通过利用电网闲置容量来 一项由谷歌和特斯拉等公司组成的新联盟将通过利用电网闲置容量来解决能源可负担性问题。（AXIOS） 一项由谷歌和特斯拉等公司组成的新联盟将通过利用电网闲置容量来解决能源可负担性问题。（AXIOS）",
+      "full_text": "一项由谷歌和特斯拉等公司组成的新联盟将通过利用电网闲置容量来解决能源可负担性问题。（AXIOS）",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-19",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://wallstreetcn/2026-03-10 20:56:35",
+      "publish_time": "2026-03-10T20:56:35",
+      "dossier_path": "reports/articles/2026-03-11/article_3388.json"
+    },
+    {
+      "article_id": 575,
+      "title": "韩国产业通商资源部：韩国正参与国际能源署（IEA）关于释放石",
+      "summary": "韩国产业通商资源部：韩国正参与国际能源署（IEA）关于释放石 韩国产业通商资源部：韩国正参与国际能源署（IEA）关于释放石油储备的讨论，正在考虑采取何种立场。 韩国产业通商资源部：韩国正参与国际能源署（IEA）关于释放石油储备的讨论，正在考虑采取何种立场。",
+      "full_text": "韩国产业通商资源部：韩国正参与国际能源署（IEA）关于释放石油储备的讨论，正在考虑采取何种立场。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-374",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-11 12:26:57",
+      "publish_time": "2026-03-11T12:26:57",
+      "dossier_path": "reports/articles/2026-03-11/article_575.json"
+    },
+    {
+      "article_id": 3941,
+      "title": "美银全球研究恢复对高通公司覆盖，评级为“跑输大盘”；目标价为",
+      "summary": "美银全球研究恢复对高通公司覆盖，评级为“跑输大盘”；目标价为 美银全球研究恢复对高通公司覆盖，评级为“跑输大盘”；目标价为145美元。 美银全球研究恢复对高通公司覆盖，评级为“跑输大盘”；目标价为145美元。",
+      "full_text": "美银全球研究恢复对高通公司覆盖，评级为“跑输大盘”；目标价为145美元。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-125",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-10 19:08:41",
+      "publish_time": "2026-03-10T19:08:41",
+      "dossier_path": "reports/articles/2026-03-11/article_3941.json"
+    },
+    {
+      "article_id": 874,
+      "title": "宁德时代业绩超预期引爆股价 近三日累计涨超16%",
+      "summary": "宁德时代业绩超预期引爆股价 近三日累计涨超16% 【宁德时代业绩超预期引爆股价 近三日累计涨超16%】今日锂电池股延续涨势。截至发稿，宁德时代(03750.HK)涨8.91%、彩客新能源(01986.HK)涨7.06%、中创新航(03931.HK)涨7.01%。根据宁德时代的最新财报，2025年第四季度实现归母净利润231.67亿元，同比大幅增长57.1%，环比提升25%，显著超出市场预期的196亿元，创两 【宁德时代业绩超预期引爆股价 近三日累计涨超16%】今日锂电池股延续涨势。截至发稿，宁德时代(03750.HK)涨8.91%、彩客新能源(01986.HK)涨7.06%、中创新航(03931.HK)涨7.01%。根据宁德时代的最新财报，2025年第四季度实现归母净利润231.67亿元，同比大幅增长57.1%，环比提升25%，显著超出市场预期的196亿元，创两年半以来最大同比增幅。",
+      "full_text": "【宁德时代业绩超预期引爆股价 近三日累计涨超16%】今日锂电池股延续涨势。截至发稿，宁德时代(03750.HK)涨8.91%、彩客新能源(01986.HK)涨7.06%、中创新航(03931.HK)涨7.01%。根据宁德时代的最新财报，2025年第四季度实现归母净利润231.67亿元，同比大幅增长57.1%，环比提升25%，显著超出市场预期的196亿元，创两年半以来最大同比增幅。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-123",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 1.6666666666666665,
+      "cluster_size": 5,
+      "url": "tushare://eastmoney/2026-03-11 10:55:20",
+      "publish_time": "2026-03-11T10:55:20",
+      "dossier_path": "reports/articles/2026-03-11/article_874.json"
+    },
+    {
+      "article_id": 4978,
+      "title": "【金浦钛业：全资子公司徐州钛白与中研创星签订租赁经营合作协议",
+      "summary": "【金浦钛业：全资子公司徐州钛白与中研创星签订租赁经营合作协议 【金浦钛业：全资子公司徐州钛白与中研创星签订租赁经营合作协议】金浦钛业公告，全资子公司徐州钛白化工有限责任公司拟以现有生产线与江苏中研创星材料科技有限公司开展租赁经营合作，合作期三年。合作期内，净利润为正时双方按约定比例分配利润，净利润为负时由中研创星独自承担所有成本和损失等。 【金浦钛业：全资子公司徐州钛白与中研创星签订租赁经营合作协议】金浦钛业公告，全资子公司徐州钛白化工有限责任公司拟以现有生产线与江苏中研创星材料科技有限公司开展租赁经营合作，合作期三年。合作期内，净利润为正时双方按约定比例分配利润，净利润为负时由中研创星独自承担所有成本和损失等。",
+      "full_text": "【金浦钛业：全资子公司徐州钛白与中研创星签订租赁经营合作协议】金浦钛业公告，全资子公司徐州钛白化工有限责任公司拟以现有生产线与江苏中研创星材料科技有限公司开展租赁经营合作，合作期三年。合作期内，净利润为正时双方按约定比例分配利润，净利润为负时由中研创星独自承担所有成本和损失等。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-214",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 1.6666666666666665,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-10 16:23:27",
+      "publish_time": "2026-03-10T16:23:27",
+      "dossier_path": "reports/articles/2026-03-11/article_4978.json"
+    },
+    {
+      "article_id": 2429,
+      "title": "周二（3月10日），美联储隔夜逆回购协议（RRP）使用规模为",
+      "summary": "周二（3月10日），美联储隔夜逆回购协议（RRP）使用规模为 周二（3月10日），美联储隔夜逆回购协议（RRP）使用规模为2.78亿美元（交易对手4家），上个交易日报3.32亿美元。 周二（3月10日），美联储隔夜逆回购协议（RRP）使用规模为2.78亿美元（交易对手4家），上个交易日报3.32亿美元。",
+      "full_text": "周二（3月10日），美联储隔夜逆回购协议（RRP）使用规模为2.78亿美元（交易对手4家），上个交易日报3.32亿美元。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-219",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://wallstreetcn/2026-03-11 01:16:21",
+      "publish_time": "2026-03-11T01:16:21",
+      "dossier_path": "reports/articles/2026-03-11/article_2429.json"
+    },
+    {
+      "article_id": 4711,
+      "title": "香港交易所信息显示，贝莱德（BlackRock）在中兴通讯H",
+      "summary": "香港交易所信息显示，贝莱德（BlackRock）在中兴通讯H 香港交易所信息显示，贝莱德（BlackRock）在中兴通讯H股的持股比例于03月05日从7.59%升至8.25%。 香港交易所信息显示，贝莱德（BlackRock）在中兴通讯H股的持股比例于03月05日从7.59%升至8.25%。",
+      "full_text": "香港交易所信息显示，贝莱德（BlackRock）在中兴通讯H股的持股比例于03月05日从7.59%升至8.25%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-598",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-10 17:07:10",
+      "publish_time": "2026-03-10T17:07:10",
+      "dossier_path": "reports/articles/2026-03-11/article_4711.json"
+    },
+    {
+      "article_id": 3743,
+      "title": "财联社3月10日电，美国三大股指期货全部转跌。道琼斯指数期货",
+      "summary": "财联社3月10日电，美国三大股指期货全部转跌。道琼斯指数期货 财联社3月10日电，美国三大股指期货全部转跌。道琼斯指数期货跌0.12%，标普500指数期货跌0.13%，纳斯达克100指数期货跌0.05%。 财联社3月10日电，美国三大股指期货全部转跌。道琼斯指数期货跌0.12%，标普500指数期货跌0.13%，纳斯达克100指数期货跌0.05%。",
+      "full_text": "财联社3月10日电，美国三大股指期货全部转跌。道琼斯指数期货跌0.12%，标普500指数期货跌0.13%，纳斯达克100指数期货跌0.05%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-119",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://cls/2026-03-10 19:53:38",
+      "publish_time": "2026-03-10T19:53:38",
+      "dossier_path": "reports/articles/2026-03-11/article_3743.json"
+    },
+    {
+      "article_id": 3747,
+      "title": "芯原股份：筹划发行H股股票并在香港联合交易所有限公司上市。",
+      "summary": "芯原股份：筹划发行H股股票并在香港联合交易所有限公司上市。 芯原股份：筹划发行H股股票并在香港联合交易所有限公司上市。 芯原股份：筹划发行H股股票并在香港联合交易所有限公司上市。",
+      "full_text": "芯原股份：筹划发行H股股票并在香港联合交易所有限公司上市。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-356",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://wallstreetcn/2026-03-10 19:53:02",
+      "publish_time": "2026-03-10T19:53:02",
+      "dossier_path": "reports/articles/2026-03-11/article_3747.json"
+    },
+    {
+      "article_id": 2395,
+      "title": "美国农业部表示，由于2月遭遇霜冻，美国食糖产量预计将下降。",
+      "summary": "美国农业部表示，由于2月遭遇霜冻，美国食糖产量预计将下降。 美国农业部表示，由于2月遭遇霜冻，美国食糖产量预计将下降。 美国农业部表示，由于2月遭遇霜冻，美国食糖产量预计将下降。",
+      "full_text": "美国农业部表示，由于2月遭遇霜冻，美国食糖产量预计将下降。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-380",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-11 01:25:28",
+      "publish_time": "2026-03-11T01:25:28",
+      "dossier_path": "reports/articles/2026-03-11/article_2395.json"
+    },
+    {
+      "article_id": 4188,
+      "title": "波兰总统府发言人：SAFE计划为波兰提供1863亿兹罗提，用",
+      "summary": "波兰总统府发言人：SAFE计划为波兰提供1863亿兹罗提，用 波兰总统府发言人：SAFE计划为波兰提供1863亿兹罗提，用于威慑、机动和国家韧性建设。这才是国家安全建设的基石。 波兰总统府发言人：SAFE计划为波兰提供1863亿兹罗提，用于威慑、机动和国家韧性建设。这才是国家安全建设的基石。",
+      "full_text": "波兰总统府发言人：SAFE计划为波兰提供1863亿兹罗提，用于威慑、机动和国家韧性建设。这才是国家安全建设的基石。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-106",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-10 18:24:39",
+      "publish_time": "2026-03-10T18:24:39",
+      "dossier_path": "reports/articles/2026-03-11/article_4188.json"
+    },
+    {
+      "article_id": 5249,
+      "title": "海南矿业：公司在阿曼生产的原油无需经过霍尔木兹海峡",
+      "summary": "海南矿业：公司在阿曼生产的原油无需经过霍尔木兹海峡 海南矿业3月10日在互动平台表示，公司在阿曼生产的原油无需经过霍尔木兹海峡，霍尔木兹海峡封锁对阿曼项目原油生产和运输不会造成影响。 海南矿业3月10日在互动平台表示，公司在阿曼生产的原油无需经过霍尔木兹海峡，霍尔木兹海峡封锁对阿曼项目原油生产和运输不会造成影响。",
+      "full_text": "海南矿业3月10日在互动平台表示，公司在阿曼生产的原油无需经过霍尔木兹海峡，霍尔木兹海峡封锁对阿曼项目原油生产和运输不会造成影响。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-353",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://jinrongjie/2026-03-10 15:42:58",
+      "publish_time": "2026-03-10T15:42:58",
+      "dossier_path": "reports/articles/2026-03-11/article_5249.json"
+    },
+    {
+      "article_id": 2476,
+      "title": "WTI原油失守82美元/桶，日内跌13.49%。",
+      "summary": "WTI原油失守82美元/桶，日内跌13.49%。 WTI原油失守82美元/桶，日内跌13.49%。 WTI原油失守82美元/桶，日内跌13.49%。",
+      "full_text": "WTI原油失守82美元/桶，日内跌13.49%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-853",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-11 01:02:22",
+      "publish_time": "2026-03-11T01:02:22",
+      "dossier_path": "reports/articles/2026-03-11/article_2476.json"
+    },
+    {
+      "article_id": 4722,
+      "title": "马来西亚KLCI指数收涨1.6%，至1,701.68点。",
+      "summary": "马来西亚KLCI指数收涨1.6%，至1,701.68点。 马来西亚KLCI指数收涨1.6%，至1,701.68点。 马来西亚KLCI指数收涨1.6%，至1,701.68点。",
+      "full_text": "马来西亚KLCI指数收涨1.6%，至1,701.68点。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-861",
+      "importance_score": 45.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-10 17:06:09",
+      "publish_time": "2026-03-10T17:06:09",
+      "dossier_path": "reports/articles/2026-03-11/article_4722.json"
+    },
+    {
+      "article_id": 4836,
+      "title": "【白云机场：2026年2月起降架次、旅客吞吐量等数据同比增长",
+      "summary": "【白云机场：2026年2月起降架次、旅客吞吐量等数据同比增长 【白云机场：2026年2月起降架次、旅客吞吐量等数据同比增长】白云机场公告称，2026年2月起降架次47298架次，同比增长17.96%；旅客吞吐量7475924人次，同比增长18.39%；货邮吞吐量175755.98吨，同比增长11.52%。1-2月累计起降架次96817架次，同比增长10.14%；累计旅客吞吐量14969735人次，同比增长11.26%； 【白云机场：2026年2月起降架次、旅客吞吐量等数据同比增长】白云机场公告称，2026年2月起降架次47298架次，同比增长17.96%；旅客吞吐量7475924人次，同比增长18.39%；货邮吞吐量175755.98吨，同比增长11.52%。1-2月累计起降架次96817架次，同比增长10.14%；累计旅客吞吐量14969735人次，同比增长11.26%；累计货邮吞吐量381014.79吨，同比增长7.85%。",
+      "full_text": "【白云机场：2026年2月起降架次、旅客吞吐量等数据同比增长】白云机场公告称，2026年2月起降架次47298架次，同比增长17.96%；旅客吞吐量7475924人次，同比增长18.39%；货邮吞吐量175755.98吨，同比增长11.52%。1-2月累计起降架次96817架次，同比增长10.14%；累计旅客吞吐量14969735人次，同比增长11.26%；累计货邮吞吐量381014.79吨，同比增长7.85%。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-391",
+      "importance_score": 45.0,
+      "sentiment_value": 0.3333333333333333,
+      "sentiment_score": 1.6666666666666665,
+      "cluster_size": 5,
+      "url": "tushare://sina/2026-03-10 16:47:31",
+      "publish_time": "2026-03-10T16:47:31",
+      "dossier_path": "reports/articles/2026-03-11/article_4836.json"
+    },
+    {
+      "article_id": 5323,
+      "title": "外交部：冲突升级不符合任何一方的利益",
+      "summary": "外交部：冲突升级不符合任何一方的利益 【外交部：冲突升级不符合任何一方的利益】3月10日，外交部发言人郭嘉昆主持例行记者会，有记者围绕中国对当前中东局势政策主张提问。郭嘉昆指出，中国政府中东问题特使翟隽正在中东地区穿梭访问。战事延宕、冲突升级，不符合任何一方的利益。中方将继续同包括冲突当事方在内的有关各方保持沟通，加强斡旋，凝聚共识，推动局势缓和降温。 【外交部：冲突升级不符合任何一方的利益】3月10日，外交部发言人郭嘉昆主持例行记者会，有记者围绕中国对当前中东局势政策主张提问。郭嘉昆指出，中国政府中东问题特使翟隽正在中东地区穿梭访问。战事延宕、冲突升级，不符合任何一方的利益。中方将继续同包括冲突当事方在内的有关各方保持沟通，加强斡旋，凝聚共识，推动局势缓和降温。",
+      "full_text": "【外交部：冲突升级不符合任何一方的利益】3月10日，外交部发言人郭嘉昆主持例行记者会，有记者围绕中国对当前中东局势政策主张提问。郭嘉昆指出，中国政府中东问题特使翟隽正在中东地区穿梭访问。战事延宕、冲突升级，不符合任何一方的利益。中方将继续同包括冲突当事方在内的有关各方保持沟通，加强斡旋，凝聚共识，推动局势缓和降温。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-326",
+      "importance_score": 61.0,
+      "sentiment_value": -0.3333333333333333,
+      "sentiment_score": -1.3333333333333333,
+      "cluster_size": 4,
+      "url": "tushare://eastmoney/2026-03-10 15:30:05",
+      "publish_time": "2026-03-10T15:30:05",
+      "dossier_path": "reports/articles/2026-03-11/article_5323.json"
+    },
+    {
+      "article_id": 3148,
+      "title": "日本经济产业大臣赤泽亮正：七国集团（G7）确认准备采取必要措",
+      "summary": "日本经济产业大臣赤泽亮正：七国集团（G7）确认准备采取必要措 日本经济产业大臣赤泽亮正：七国集团（G7）确认准备采取必要措施支持全球能源供应，包括可能释放战略石油储备。 日本经济产业大臣赤泽亮正：七国集团（G7）确认准备采取必要措施支持全球能源供应，包括可能释放战略石油储备。",
+      "full_text": "日本经济产业大臣赤泽亮正：七国集团（G7）确认准备采取必要措施支持全球能源供应，包括可能释放战略石油储备。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-485",
+      "importance_score": 53.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 4,
+      "url": "tushare://sina/2026-03-10 21:43:45",
+      "publish_time": "2026-03-10T21:43:45",
+      "dossier_path": "reports/articles/2026-03-11/article_3148.json"
+    },
+    {
+      "article_id": 4838,
+      "title": "【伊朗议长称决不寻求停火】伊朗议会议长卡利巴夫今天（3月10",
+      "summary": "【伊朗议长称决不寻求停火】伊朗议会议长卡利巴夫今天（3月10 【伊朗议长称决不寻求停火】伊朗议会议长卡利巴夫今天（3月10日）通过社交媒体表示，“我们决不寻求停火。我们坚信，必须给侵略者以迎头痛击，让其吸取教训，永不敢再生出侵略伊朗的念头。以色列将其存在建立在不断重复“战争-谈判-停火-再战争”的循环上，以此巩固其主导地位。而我们将打破这一循环。”（CCTV国际时讯） 【伊朗议长称决不寻求停火】伊朗议会议长卡利巴夫今天（3月10日）通过社交媒体表示，“我们决不寻求停火。我们坚信，必须给侵略者以迎头痛击，让其吸取教训，永不敢再生出侵略伊朗的念头。以色列将其存在建立在不断重复“战争-谈判-停火-再战争”的循环上，以此巩固其主导地位。而我们将打破这一循环。”（CCTV国际时讯）",
+      "full_text": "【伊朗议长称决不寻求停火】伊朗议会议长卡利巴夫今天（3月10日）通过社交媒体表示，“我们决不寻求停火。我们坚信，必须给侵略者以迎头痛击，让其吸取教训，永不敢再生出侵略伊朗的念头。以色列将其存在建立在不断重复“战争-谈判-停火-再战争”的循环上，以此巩固其主导地位。而我们将打破这一循环。”（CCTV国际时讯）",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-673",
+      "importance_score": 53.0,
+      "sentiment_value": -0.3333333333333333,
+      "sentiment_score": -1.3333333333333333,
+      "cluster_size": 4,
+      "url": "tushare://sina/2026-03-10 16:46:53",
+      "publish_time": "2026-03-10T16:46:53",
+      "dossier_path": "reports/articles/2026-03-11/article_4838.json"
+    },
+    {
+      "article_id": 3042,
+      "title": "德国外长：我坚信美国和以色列已做好寻求外交解决方案的准备。",
+      "summary": "德国外长：我坚信美国和以色列已做好寻求外交解决方案的准备。 德国外长：我坚信美国和以色列已做好寻求外交解决方案的准备。 德国外长：我坚信美国和以色列已做好寻求外交解决方案的准备。",
+      "full_text": "德国外长：我坚信美国和以色列已做好寻求外交解决方案的准备。",
+      "source": "tushare",
+      "category": "ALL",
+      "cluster_id": "ALL-978",
+      "importance_score": 53.0,
+      "sentiment_value": 0.0,
+      "sentiment_score": 0.0,
+      "cluster_size": 4,
+      "url": "tushare://sina/2026-03-10 22:11:25",
+      "publish_time": "2026-03-10T22:11:25",
+      "dossier_path": "reports/articles/2026-03-11/article_3042.json"
+    }
+  ],
+  "top_articles": [
+    4496,
+    4463,
+    3457,
+    2387,
+    2598,
+    1,
+    2594,
+    5252,
+    2439,
+    2682,
+    320,
+    1517,
+    3557,
+    31,
+    4751,
+    1548,
+    4764,
+    2795,
+    2510,
+    672,
+    705,
+    4404,
+    1701,
+    3069,
+    4658,
+    1668,
+    238,
+    4554,
+    5262,
+    2782,
+    2470,
+    782,
+    1466,
+    671,
+    932,
+    298,
+    4781,
+    921,
+    2336,
+    702,
+    2388,
+    4116,
+    1188,
+    3395,
+    365,
+    4244,
+    3260,
+    2011,
+    3607,
+    201,
+    261,
+    4507,
+    588,
+    4329,
+    1019,
+    2521,
+    2827,
+    1300,
+    3197,
+    4294,
+    2093,
+    4053,
+    3541,
+    4247,
+    3305,
+    1765,
+    2907,
+    1968,
+    4687,
+    4965,
+    4285,
+    224,
+    1454,
+    5128,
+    2679,
+    2217,
+    250,
+    311,
+    370,
+    724,
+    3145,
+    3388,
+    575,
+    3941,
+    874,
+    4978,
+    2429,
+    4711,
+    3743,
+    3747,
+    2395,
+    4188,
+    5249,
+    2476,
+    4722,
+    4836,
+    5323,
+    3148,
+    4838,
+    3042
+  ],
+  "all_article_ids": [
+    4496,
+    4463,
+    3457,
+    2387,
+    2598,
+    1,
+    2594,
+    5252,
+    2439,
+    2682,
+    320,
+    1517,
+    3557,
+    31,
+    4751,
+    1548,
+    4764,
+    2795,
+    2510,
+    672,
+    705,
+    4404,
+    1701,
+    3069,
+    4658,
+    1668,
+    238,
+    4554,
+    5262,
+    2782,
+    2470,
+    782,
+    1466,
+    671,
+    932,
+    298,
+    4781,
+    921,
+    2336,
+    702,
+    2388,
+    4116,
+    1188,
+    3395,
+    365,
+    4244,
+    3260,
+    2011,
+    3607,
+    201,
+    261,
+    4507,
+    588,
+    4329,
+    1019,
+    2521,
+    2827,
+    1300,
+    3197,
+    4294,
+    2093,
+    4053,
+    3541,
+    4247,
+    3305,
+    1765,
+    2907,
+    1968,
+    4687,
+    4965,
+    4285,
+    224,
+    1454,
+    5128,
+    2679,
+    2217,
+    250,
+    311,
+    370,
+    724,
+    3145,
+    3388,
+    575,
+    3941,
+    874,
+    4978,
+    2429,
+    4711,
+    3743,
+    3747,
+    2395,
+    4188,
+    5249,
+    2476,
+    4722,
+    4836,
+    5323,
+    3148,
+    4838,
+    3042
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["article_id", "patches", "updated_confidence"],
+  "properties": {
+    "article_id": { "type": "string" },
+    "patches": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["target", "change"],
+        "properties": {
+          "target": { "type": "string" },
+          "change": { "type": "string" }
+        }
+      }
+    },
+    "updated_confidence": { "type": "number", "minimum": 0, "maximum": 1 }
+  },
+  "additionalProperties": true
+}

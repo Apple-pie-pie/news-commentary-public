@@ -1,0 +1,6 @@
+﻿tushare:
+  token: "[REDACTED]"
+  max_items: 0
+  slice_minutes: 30
+  use_tqdm: true
+

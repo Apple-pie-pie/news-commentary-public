@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["missing_points", "weak_evidence", "over_claims"],
+  "properties": {
+    "article_id": { "type": "string" },
+    "report_id": { "type": "string" },
+    "missing_points": { "type": "array", "items": { "type": "string" } },
+    "weak_evidence": { "type": "array", "items": { "type": "string" } },
+    "over_claims": { "type": "array", "items": { "type": "string" } }
+  },
+  "additionalProperties": true
+}

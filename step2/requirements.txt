@@ -1,0 +1,11 @@
+requests>=2.32.3
+PyYAML>=6.0.2
+jsonschema>=4.23.0
+markdown>=3.7
+python-dotenv>=1.0.1
+cos-python-sdk-v5>=1.9.33
+torch>=2.3.0
+transformers>=4.56.0
+accelerate>=0.34.0
+huggingface_hub>=0.24.0
+sentencepiece>=0.2.0

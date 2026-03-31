@@ -1,0 +1,44 @@
+<svg width="1200" height="320" viewBox="0 0 1200 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#5B21B6"/>
+      <stop offset="0.5" stop-color="#7C3AED"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(230 84) rotate(34) scale(254 128)">
+      <stop stop-color="#C4B5FD" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#C4B5FD" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(930 230) rotate(-18) scale(310 150)">
+      <stop stop-color="#93C5FD" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#93C5FD" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="line" x1="183" y1="96" x2="1028" y2="246" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#DDD6FE" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#BFDBFE" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="320" rx="28" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="28" fill="url(#glowA)"/>
+  <rect width="1200" height="320" rx="28" fill="url(#glowB)"/>
+  <g opacity="0.48">
+    <path d="M170 234C264 177 344 147 431 159C522 171 611 238 723 234C836 229 926 147 1036 119" stroke="url(#line)" stroke-width="2.2"/>
+    <path d="M190 96C293 132 387 128 460 111C562 87 648 44 762 67C852 85 939 137 1021 165" stroke="url(#line)" stroke-width="2.2"/>
+    <path d="M292 92L242 177L336 232L430 160L520 188L614 104L734 142L822 80L928 155L1038 118" stroke="url(#line)" stroke-width="2.4" fill="none"/>
+  </g>
+  <g fill="#F8FAFC" fill-opacity="0.92">
+    <circle cx="242" cy="177" r="5"/>
+    <circle cx="336" cy="232" r="5"/>
+    <circle cx="430" cy="160" r="5"/>
+    <circle cx="520" cy="188" r="5"/>
+    <circle cx="614" cy="104" r="5"/>
+    <circle cx="734" cy="142" r="5"/>
+    <circle cx="822" cy="80" r="5"/>
+    <circle cx="928" cy="155" r="5"/>
+    <circle cx="1038" cy="118" r="5"/>
+  </g>
+  <text x="78" y="112" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="1.5">NEWS INTELLIGENCE WORKBENCH</text>
+  <text x="78" y="178" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="48" font-weight="700">新闻整合与评论生成工作台</text>
+  <text x="78" y="224" fill="#EDE9FE" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="500">本地优先 · 深度分析 · 自动配图 · 结果交付</text>
+  <text x="78" y="268" fill="#DBEAFE" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="400">从信息采集到观点产出，再到可直接发布的展示素材，形成完整内容生产闭环。</text>
+</svg>

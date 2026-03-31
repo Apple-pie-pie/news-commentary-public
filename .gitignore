@@ -1,0 +1,15 @@
+step0/secrets.env
+step2/.env
+step3/.env
+step3/.env.remote
+step5/outputs/
+frontend/.env
+.venv/
+.remote-venv/
+frontend/node_modules/
+frontend/dist/
+step3/node_modules/
+step1/data/db/
+step1/data/cookies/
+step1/data/logs/
+step1/data/runtime_cache/

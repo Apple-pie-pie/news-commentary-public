@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>News Hub Daily</title>
+  <style>
+    :root {
+      --bg: #f6f3ea;
+      --panel: #fffdf7;
+      --ink: #21201c;
+      --muted: #6d6759;
+      --accent: #c23b22;
+      --line: #e7e0d3;
+    }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at top right, #f8efe3 0%, var(--bg) 45%);
+      color: var(--ink);
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    .wrap {
+      max-width: 920px;
+      margin: 24px auto;
+      padding: 24px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 8px 30px rgba(0,0,0,.08);
+    }
+    h1 { margin-top: 0; font-size: 32px; }
+    .meta { color: var(--muted); font-size: 14px; }
+    .item { border-top: 1px solid var(--line); padding: 14px 0; }
+    .score-line { font-size: 14px; font-weight: 700; color: #7d2a17; margin-bottom: 4px; }
+    .title { font-size: 20px; margin-bottom: 6px; }
+    .chip { display: inline-block; font-size: 12px; padding: 2px 8px; border: 1px solid var(--line); border-radius: 999px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>News Hub Daily</h1>
+    <div class="meta">Run: {{ run_id }} | Generated: {{ generated_at }}</div>
+    {% if items %}
+      {% for i in items %}
+      <article class="item">
+        <div class="score-line">情感分: {{ '%.1f'|format(i.sentiment_score or 50) }}</div>
+        <div class="title">{{ i.title_zh_cn or i.title_original }}</div>
+        <div class="meta">{{ i.source_name }} | {{ i.bucket_type }} | rank={{ i.rank_score or 0 }}</div>
+        <p>{{ i.digest_text }}</p>
+        <span class="chip">cluster {{ i.cluster_id }}</span>
+        {% if i.detail_url %}
+        <div><a href="{{ i.detail_url }}" target="_blank">查看详情</a></div>
+        {% elif i.document_id %}
+        <div><a href="/report/article/{{ i.document_id }}" target="_blank">查看详情</a></div>
+        {% elif i.source_url %}
+        <div><a href="{{ i.source_url }}" target="_blank">source link</a></div>
+        {% endif %}
+      </article>
+      {% endfor %}
+    {% else %}
+      <p>No items in this run.</p>
+    {% endif %}
+  </main>
+</body>
+</html>

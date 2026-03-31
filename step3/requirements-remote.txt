@@ -1,0 +1,9 @@
+torch
+transformers
+accelerate
+diffusers
+cos-python-sdk-v5
+python-dotenv
+requests
+Pillow
+huggingface_hub

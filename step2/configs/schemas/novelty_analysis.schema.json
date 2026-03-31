@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "novelty_score",
+    "anomaly_score",
+    "innovation_score",
+    "core_novelty",
+    "what_is_unusual",
+    "broken_prior_beliefs",
+    "historical_comparison",
+    "false_alarm_risks",
+    "confidence"
+  ],
+  "properties": {
+    "article_id": { "type": "string" },
+    "novelty_score": { "type": "number", "minimum": 0, "maximum": 100 },
+    "anomaly_score": { "type": "number", "minimum": 0, "maximum": 100 },
+    "innovation_score": { "type": "number", "minimum": 0, "maximum": 100 },
+    "core_novelty": { "type": "string" },
+    "what_is_unusual": { "type": "array", "items": { "type": "string" } },
+    "broken_prior_beliefs": { "type": "array", "items": { "type": "string" } },
+    "historical_comparison": { "type": "string" },
+    "false_alarm_risks": { "type": "array", "items": { "type": "string" } },
+    "confidence": { "type": "number", "minimum": 0, "maximum": 100 }
+  },
+  "additionalProperties": true
+}
